@@ -1,14 +1,14 @@
 {
 "meta": {
-"updated": "2026-11-29T02:06:45.120414+00:00",
+"updated": "2026-11-29T10:28:02.261492+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
 "new": 0
 },
 "ios": {
-"fetched": 500,
-"new": 66
+"fetched": 50,
+"new": 1
 }
 },
 "android_id": "com.wooriwm.txsmart",
@@ -20,13 +20,24 @@
 "version": "9.96"
 },
 "ios": {
-"score": 2.50409,
-"ratings": 3182,
+"score": 2.50361,
+"ratings": 3183,
 "version": "12.76"
 }
 }
 },
 "reviews": [
+{
+"id": "i_14840681741",
+"store": "ios",
+"rating": 1,
+"title": "업데이트 뭣같이 했네",
+"content": "외화, 원화, 환율 한번에 보기 좋아서 쓰는걸 토스같이 바꾸는건 어떤 놈 머리에서 나온 아이디어냐",
+"version": "12.76",
+"date": "2026-11-27T04:50:24-07:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_6fdb8a11-d286-4322-883c-a0d558b63a56",
 "store": "android",
