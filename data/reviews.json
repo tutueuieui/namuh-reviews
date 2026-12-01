@@ -1,10 +1,10 @@
 {
 "meta": {
-"updated": "2026-12-01T02:12:53.176994+00:00",
+"updated": "2026-12-01T19:24:37.220891+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 2
 },
 "ios": {
 "fetched": 500,
@@ -15,18 +15,51 @@
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.471178,
-"ratings": 12519,
+"score": 2.471226,
+"ratings": 12521,
 "version": "9.96"
 },
 "ios": {
-"score": 2.50345,
-"ratings": 3184,
+"score": 2.50298,
+"ratings": 3185,
 "version": "12.76"
 }
 }
 },
 "reviews": [
+{
+"id": "a_612b6f96-57cb-4bfe-8aa6-1d6d4b97037f",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "오류 개많고 트레이딩뷰도 가로모드 안되고 파생 확인 안되는거 많고 확인하는 것도 개불편",
+"version": "9.96",
+"date": "2026-11-30T04:30:28+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "a_edf3da41-6b26-4fde-a4e8-f4aab36fa66c",
+"store": "android",
+"rating": 3,
+"title": "",
+"content": "종목들어가서 날짜별 종가도 에프터장 포함미포함 여부 체크 만들어주면안되나요. 헥갈립니다 에프터장 기준으로 나와서",
+"version": "9.96",
+"date": "2026-11-30T02:42:58+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "i_14851661684",
+"store": "ios",
+"rating": 1,
+"title": "갈수록 불편해짐",
+"content": "업뎃 이후 앱이 무겁고 서비스 안정화에 힘좀 썻으면 그냥 앱 자체가 틀내남",
+"version": "12.76",
+"date": "2026-11-29T16:57:37-07:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "i_14840681741",
 "store": "ios",
