@@ -553,7 +553,7 @@ function trend(all) {
   const ts = S.trendStore, tn = STORES[ts];
   const p = all.filter((r) => r.store === ts);
   $("trend-legend").innerHTML = `<span><i style="background:var(--${ts})"></i>${tn} 평균 별점</span><span><i class="box" style="background:var(--${ts})"></i>주간 리뷰 수</span>`;
-  const svg = $("trend"), W = svg.clientWidth || 800, H = 270, P = { l: 40, r: 44, t: 14, b: 28 };
+  const svg = $("trend"), W = svg.clientWidth || 800, H = 270, P = { l: 26, r: 32, t: 14, b: 28 };
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   svg.setAttribute("aria-label", `${tn} 주간 평균 별점 추이`);
   if (!p.length) { svg.innerHTML = `<text x="${W/2}" y="${H/2}" font-size="15" fill="var(--sub)" text-anchor="middle">이 기간에 ${tn} 리뷰가 없어요</text>`; return; }
@@ -566,8 +566,8 @@ function trend(all) {
   const iw = W - P.l - P.r, ih = H - P.t - P.b, bw = iw / weeks.length;
   const x = (i) => P.l + i * bw + bw / 2, yR = (v) => P.t + ih - (v - 1) / 4 * ih;
   let g = "";
-  [1,2,3,4,5].forEach((v) => g += `<line x1="${P.l}" x2="${W-P.r}" y1="${yR(v)}" y2="${yR(v)}" stroke="var(--line)"/><text x="${P.l-8}" y="${yR(v)+4}" font-size="12" fill="var(--faint)" text-anchor="end">${v}★</text>`);
-  g += `<text x="${W-P.r+8}" y="${P.t+8}" font-size="12" fill="var(--faint)">${maxN}건</text>`;
+  [1,2,3,4,5].forEach((v) => g += `<line x1="${P.l}" x2="${W-P.r}" y1="${yR(v)}" y2="${yR(v)}" stroke="var(--line)"/><text x="${P.l-4}" y="${yR(v)+4}" font-size="12" fill="var(--faint)" text-anchor="end">${v}★</text>`);
+  g += `<text x="${W-P.r+4}" y="${P.t+8}" font-size="12" fill="var(--faint)">${maxN}건</text>`;
   const keys = [ts], gw = bw * 0.7;
   weeks.forEach((w, i) => keys.forEach((k, j) => {
     const a = by[k].get(w), h = a.length / maxN * ih;
