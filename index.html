@@ -577,7 +577,7 @@ function trend(all) {
     const pts = weeks.map((w, i) => { const a = by[k].get(w); return a.length ? [x(i), yR(avg(a)), a] : null; }).filter(Boolean);
     if (!pts.length) return;
     g += `<polyline points="${pts.map((q) => q[0] + "," + q[1]).join(" ")}" fill="none" stroke="var(--${k})" stroke-width="2" stroke-linejoin="round"/>`;
-    pts.forEach((q) => g += `<circle cx="${q[0]}" cy="${q[1]}" r="3" fill="var(--surface)" stroke="var(--${k})" stroke-width="1.5"><title>${STORES[k]} · ★${avg(q[2]).toFixed(2)} (${q[2].length}건)</title></circle>`);
+    pts.forEach((q) => g += `<circle cx="${q[0]}" cy="${q[1]}" r="2" fill="var(--surface)" stroke="var(--${k})" stroke-width="1.2"><title>${STORES[k]} · ★${avg(q[2]).toFixed(2)} (${q[2].length}건)</title></circle>`);
   });
   const step = Math.ceil(weeks.length / 9);
   weeks.forEach((w, i) => { if (i % step === 0) { const dt = new Date(w); g += `<text x="${x(i)}" y="${H-6}" font-size="12" fill="var(--faint)" text-anchor="middle">${dt.getMonth()+1}/${dt.getDate()}</text>`; } });
