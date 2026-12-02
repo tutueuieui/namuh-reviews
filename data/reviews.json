@@ -1,32 +1,43 @@
 {
 "meta": {
-"updated": "2026-12-01T19:24:37.220891+00:00",
+"updated": "2026-12-02T16:11:11.657437+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 2
+"new": 1
 },
 "ios": {
 "fetched": 500,
-"new": 65
+"new": 64
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.471226,
+"score": 2.468724,
 "ratings": 12521,
 "version": "9.96"
 },
 "ios": {
-"score": 2.50298,
-"ratings": 3185,
+"score": 2.50328,
+"ratings": 3187,
 "version": "12.76"
 }
 }
 },
 "reviews": [
+{
+"id": "a_4edc209f-716e-4cbd-a36a-dc35072cd8a1",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "본인인증한지 얼마 안돼서 다시 인증 하라하고 오류도 많음.",
+"version": "9.96",
+"date": "2026-12-01T00:25:01+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_612b6f96-57cb-4bfe-8aa6-1d6d4b97037f",
 "store": "android",
@@ -376,7 +387,7 @@
 "content": "로그인 대기화면 사진 좀 이쁜 걸로 바꿔주세요 카더가든 보내고 이쁜애로 바꿨다고 광고한 것치곤 a컷이 아니라 b컷급 사진으로 고른 거 같아요",
 "version": "9.96",
 "date": "2026-11-11T00:17:54+00:00",
-"likes": 0,
+"likes": 1,
 "replied": false
 },
 {
