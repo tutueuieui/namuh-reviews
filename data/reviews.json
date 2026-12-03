@@ -1,10 +1,10 @@
 {
 "meta": {
-"updated": "2026-12-02T16:11:11.657437+00:00",
+"updated": "2026-12-03T18:14:04.067060+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 1
+"new": 2
 },
 "ios": {
 "fetched": 500,
@@ -15,18 +15,40 @@
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.468724,
-"ratings": 12521,
+"score": 2.4629476,
+"ratings": 12524,
 "version": "9.96"
 },
 "ios": {
-"score": 2.50328,
+"score": 2.50234,
 "ratings": 3187,
 "version": "12.76"
 }
 }
 },
 "reviews": [
+{
+"id": "a_7d24c8f0-501f-444e-a585-c1dd52a08abf",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "해외서 잘만쓰다가 오늘 갑자기 접속안되네. 농협보안 대단해요. 정보는 다털려도 정작 실고객들은 보안이 어쩌구 뭐가 어쩌구해서 남들은 내정보 털어가도 정작 본인은 못쓰는 대단한농협.",
+"version": "9.98",
+"date": "2026-12-02T13:02:38+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "a_be7889cf-1298-4440-a186-d2bb4fec7cab",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "최악",
+"version": "9.98",
+"date": "2026-12-02T12:29:12+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_4edc209f-716e-4cbd-a36a-dc35072cd8a1",
 "store": "android",
