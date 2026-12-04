@@ -1,27 +1,27 @@
 {
 "meta": {
-"updated": "2026-12-03T18:14:04.067060+00:00",
+"updated": "2026-12-04T09:43:38.632631+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 2
+"new": 0
 },
 "ios": {
-"fetched": 500,
-"new": 64
+"fetched": 0,
+"new": 0
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4629476,
-"ratings": 12524,
-"version": "9.96"
+"score": 2.459617,
+"ratings": 12523,
+"version": "9.98"
 },
 "ios": {
-"score": 2.50234,
-"ratings": 3187,
+"score": 2.50141,
+"ratings": 3189,
 "version": "12.76"
 }
 }
@@ -35,7 +35,7 @@
 "content": "해외서 잘만쓰다가 오늘 갑자기 접속안되네. 농협보안 대단해요. 정보는 다털려도 정작 실고객들은 보안이 어쩌구 뭐가 어쩌구해서 남들은 내정보 털어가도 정작 본인은 못쓰는 대단한농협.",
 "version": "9.98",
 "date": "2026-12-02T13:02:38+00:00",
-"likes": 0,
+"likes": 1,
 "replied": false
 },
 {
@@ -57,7 +57,7 @@
 "content": "본인인증한지 얼마 안돼서 다시 인증 하라하고 오류도 많음.",
 "version": "9.96",
 "date": "2026-12-01T00:25:01+00:00",
-"likes": 0,
+"likes": 1,
 "replied": false
 },
 {
