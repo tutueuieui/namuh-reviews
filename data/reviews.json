@@ -1,22 +1,22 @@
 {
 "meta": {
-"updated": "2026-12-04T09:43:38.632631+00:00",
+"updated": "2026-12-04T19:07:52.894509+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 1
 },
 "ios": {
-"fetched": 0,
-"new": 0
+"fetched": 500,
+"new": 64
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.459617,
-"ratings": 12523,
+"score": 2.4611528,
+"ratings": 12524,
 "version": "9.98"
 },
 "ios": {
@@ -27,6 +27,17 @@
 }
 },
 "reviews": [
+{
+"id": "a_997c8b7f-2aba-4b10-b2f7-cb8f06edfc9e",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "업데이트 할 때마다 간편조회서비스는 됐다 안됐다...앱 검수도 안하나..",
+"version": "9.98",
+"date": "2026-12-03T11:56:15+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_7d24c8f0-501f-444e-a585-c1dd52a08abf",
 "store": "android",
@@ -46,6 +57,17 @@
 "content": "최악",
 "version": "9.98",
 "date": "2026-12-02T12:29:12+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "i_14862013698",
+"store": "ios",
+"rating": 1,
+"title": "2시간째 접속 안됨",
+"content": "접속 안됨 이슈 ㅡㅡ 빨리 고쳐주세요",
+"version": "12.76",
+"date": "2026-12-02T05:14:44-07:00",
 "likes": 0,
 "replied": false
 },
