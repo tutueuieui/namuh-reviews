@@ -1,22 +1,22 @@
 {
 "meta": {
-"updated": "2026-12-04T19:07:52.894509+00:00",
+"updated": "2026-12-05T01:50:02.185603+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 1
+"new": 3
 },
 "ios": {
 "fetched": 500,
-"new": 64
+"new": 63
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4611528,
-"ratings": 12524,
+"score": 2.459617,
+"ratings": 12527,
 "version": "9.98"
 },
 "ios": {
@@ -27,6 +27,39 @@
 }
 },
 "reviews": [
+{
+"id": "a_d049af62-7992-4e82-9e40-6be8c0503719",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "0점 있으면 주고 싶네요. 로딩 불량, 콘텐츠 화면 불량, 화면 렉 및 터치 먹통 등 어플 개판입니다. 오류 생겨도 고칠 생각 안하고 방치하나요? 이용자가 떠나서 다른 증권사 쓰라는 건가요?",
+"version": "9.98",
+"date": "2026-12-04T01:18:12+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "a_d4517960-932b-42ef-93ae-dc57bd7f7565",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "최저 점수가 1점인게 아쉽네 주식 팔려고 들어가는데 안들어가지고 계속 네트워크 에러라고 쳐뜨네 나무증권 탈출은 지능순인듯 잘 있어라",
+"version": "9.98",
+"date": "2026-12-04T00:29:00+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "a_e161f97e-2f8d-464b-9567-735675b2cdc6",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "3일째 접속이 안된다",
+"version": "",
+"date": "2026-12-04T00:21:40+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_997c8b7f-2aba-4b10-b2f7-cb8f06edfc9e",
 "store": "android",
