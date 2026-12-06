@@ -1,14 +1,14 @@
 {
 "meta": {
-"updated": "2026-12-06T10:26:44.670424+00:00",
+"updated": "2026-12-06T19:17:54.256472+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
 "new": 0
 },
 "ios": {
-"fetched": 50,
-"new": 0
+"fetched": 500,
+"new": 63
 }
 },
 "android_id": "com.wooriwm.txsmart",
@@ -20,8 +20,8 @@
 "version": "9.98"
 },
 "ios": {
-"score": 2.50141,
-"ratings": 3189,
+"score": 2.50094,
+"ratings": 3190,
 "version": "12.76"
 }
 }
@@ -35,6 +35,17 @@
 "content": "빠르게열료서 주계좌로쓰고잇엇는데 엄청느려졋고 요즘엔 아예열리질않음",
 "version": "9.98",
 "date": "2026-12-05T01:12:33+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "i_14873818802",
+"store": "ios",
+"rating": 1,
+"title": "접속안됨",
+"content": "앱리뷰 처음써보는데 정말 성질이 날정도로 접속이 안됩니다. 앱안정화좀 신경써주세요",
+"version": "12.76",
+"date": "2026-12-04T23:29:13-07:00",
 "likes": 0,
 "replied": false
 },
