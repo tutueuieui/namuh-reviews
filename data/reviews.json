@@ -1,14 +1,14 @@
 {
 "meta": {
-"updated": "2026-12-06T19:17:54.256472+00:00",
+"updated": "2026-12-07T01:53:25.468403+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 1
 },
 "ios": {
 "fetched": 500,
-"new": 63
+"new": 62
 }
 },
 "android_id": "com.wooriwm.txsmart",
@@ -16,7 +16,7 @@
 "store_stats": {
 "android": {
 "score": 2.4624374,
-"ratings": 12529,
+"ratings": 12530,
 "version": "9.98"
 },
 "ios": {
@@ -27,6 +27,17 @@
 }
 },
 "reviews": [
+{
+"id": "a_95263a25-af1c-4808-a2a2-93a136642503",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "나무 어플 사용하다 밖에 나가서 잠깐 다른 어플 사용하다보면 언제부턴가 나무 어플 저절로 꺼짐. 예전에는 안그랬는데. 왜 그런거요?",
+"version": "9.96",
+"date": "2026-12-05T20:08:10+00:00",
+"likes": 2,
+"replied": false
+},
 {
 "id": "a_b0430020-f2df-4894-8439-6c8859a6f3ce",
 "store": "android",
