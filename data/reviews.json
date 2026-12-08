@@ -1,10 +1,10 @@
 {
 "meta": {
-"updated": "2026-12-08T02:04:25.663177+00:00",
+"updated": "2026-12-08T13:17:23.393235+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 2
 },
 "ios": {
 "fetched": 500,
@@ -15,18 +15,62 @@
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.460768,
+"score": 2.457429,
 "ratings": 12530,
 "version": "9.98"
 },
 "ios": {
-"score": 2.50125,
-"ratings": 3188,
+"score": 2.5003,
+"ratings": 3190,
 "version": "12.76"
 }
 }
 },
 "reviews": [
+{
+"id": "a_c51df2b5-3132-4a0c-b41a-6d88eb5cdb4b",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "영점이 없는게 아쉽습니다",
+"version": "9.98",
+"date": "2026-12-07T10:06:13+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "a_f3cc193a-f73a-403a-8ae8-76f35ea7c26d",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "앱을 머 어찌 처만들었길래 오늘 한번도 접속을 못하냐",
+"version": "9.98",
+"date": "2026-12-07T06:20:32+00:00",
+"likes": 1,
+"replied": false
+},
+{
+"id": "i_14881723669",
+"store": "ios",
+"rating": 1,
+"title": "갈수록 불편해짐",
+"content": "광고 모델에 돈쓰지 말고 서비스 안정화나 돔 해라 정리 다되면 딴 증권사로 옮기던가 해야지",
+"version": "12.76",
+"date": "2026-12-06T19:29:25-07:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "i_14881495349",
+"store": "ios",
+"rating": 1,
+"title": "아니",
+"content": "왜 거래안됨? 토스로 옮겨야겠다",
+"version": "12.76",
+"date": "2026-12-06T18:02:54-07:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_11059a43-7860-49bd-b6a8-f83b24f67ca4",
 "store": "android",
@@ -35,7 +79,7 @@
 "content": "앱이 열리지가 않노 에휴 요즘 시대에 앱이 안켜지는건 진짜 처음이네",
 "version": "9.98",
 "date": "2026-12-06T09:03:51+00:00",
-"likes": 1,
+"likes": 2,
 "replied": false
 },
 {
@@ -57,7 +101,7 @@
 "content": "빠르게열료서 주계좌로쓰고잇엇는데 엄청느려졋고 요즘엔 아예열리질않음",
 "version": "9.98",
 "date": "2026-12-05T01:12:33+00:00",
-"likes": 1,
+"likes": 2,
 "replied": false
 },
 {
