@@ -1,32 +1,76 @@
 {
 "meta": {
-"updated": "2026-12-12T03:25:23.423767+00:00",
+"updated": "2026-12-12T19:42:19.069417+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 2
+"new": 4
 },
 "ios": {
 "fetched": 500,
-"new": 61
+"new": 59
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4608333,
-"ratings": 12542,
+"score": 2.4575708,
+"ratings": 12548,
 "version": "9.98"
 },
 "ios": {
-"score": 2.4989,
-"ratings": 3193,
+"score": 2.49797,
+"ratings": 3195,
 "version": "12.76"
 }
 }
 },
 "reviews": [
+{
+"id": "a_fdb852f1-700b-4789-a917-98781360b237",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "뭔.. 신분증인증을대체몇번이나ㅜㅜ",
+"version": "9.98",
+"date": "2026-12-11T15:06:24+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "a_a2eaf3a1-377e-4e4e-ad7c-c91889e3a9b4",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "이틀 째 비정상 접속 차단이 조치가 안 되는 증권앱은 처음 봅니다. 서버가 이틀동안 접속이 안 되니 화가 많이 나네요.",
+"version": "9.98",
+"date": "2026-12-11T08:29:33+00:00",
+"likes": 2,
+"replied": false
+},
+{
+"id": "a_3122ce15-129e-408d-adca-3e44aabaa3aa",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "지금 오늘 오전부터 내내 어플이 안들어가지는 게 맞나요.. 재접속 시도 4번 5번 지나고 어플 재접속 실패가 뜨는데.. 지금 당장 나무증권계좌에서 송금해야하는 돈이 있는데 진짜 뭐 어쩌라는건지..",
+"version": "9.98",
+"date": "2026-12-11T06:24:18+00:00",
+"likes": 2,
+"replied": false
+},
+{
+"id": "a_8c951f70-9bcc-46c5-a4ec-d223ec227f15",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "3일간 계속 로그인 시도중이라고 뜰까요? 지웠다 다시 깔아도 동일한 알림이 뜹니다. 해결방안이 뭘까요?",
+"version": "9.98",
+"date": "2026-12-11T04:02:38+00:00",
+"likes": 2,
+"replied": false
+},
 {
 "id": "a_5dadb45d-d4cd-45ff-b4f6-2eaca2507e5c",
 "store": "android",
@@ -35,7 +79,7 @@
 "content": "몇시간째 켜지질 않아요. 서버 다운 되었나?",
 "version": "9.98",
 "date": "2026-12-11T02:05:30+00:00",
-"likes": 0,
+"likes": 1,
 "replied": false
 },
 {
@@ -46,6 +90,28 @@
 "content": "ㅡㅡ안된다 진짜 다 유료화시키고",
 "version": "9.98",
 "date": "2026-12-11T00:05:25+00:00",
+"likes": 1,
+"replied": false
+},
+{
+"id": "i_14897881637",
+"store": "ios",
+"rating": 1,
+"title": "접속 안됨",
+"content": "접속 안되는데 고쳐주세요ㅡㅡ 주식앱이 이러는거 문제 많네여",
+"version": "12.76",
+"date": "2026-12-10T18:52:16-07:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "i_14897427622",
+"store": "ios",
+"rating": 1,
+"title": "팔아야하는데 내돈 책임질꺼야?",
+"content": "이 거지같은 앱을 좀 고치던가 해라 \n무슨 개발자가 이렇게 일을 못 해",
+"version": "12.76",
+"date": "2026-12-10T16:08:05-07:00",
 "likes": 0,
 "replied": false
 },
@@ -101,7 +167,7 @@
 "content": "홈페이지는 도대체 언제 점검 끝나죠 앱에서 점검중이라고 내용 못 본지 며칠인지 기억도 안 나네요",
 "version": "9.98",
 "date": "2026-12-09T00:26:55+00:00",
-"likes": 1,
+"likes": 2,
 "replied": false
 },
 {
@@ -123,7 +189,7 @@
 "content": "나무증권 절대쓰지마세요 다른증권은 차트 오루없이 실시간반영 잘되는데 나무증권은 거의 매일차트 실시간반영오류에 매매체결도 늦게됩니다 제일큰문제가 돈이걸려있는데 차트가 실시간반영이안되서 돈날리는 사람 많음",
 "version": "9.98",
 "date": "2026-12-08T05:20:07+00:00",
-"likes": 2,
+"likes": 3,
 "replied": false
 },
 {
@@ -222,7 +288,7 @@
 "content": "앱이 열리지가 않노 에휴 요즘 시대에 앱이 안켜지는건 진짜 처음이네",
 "version": "9.98",
 "date": "2026-12-06T09:03:51+00:00",
-"likes": 3,
+"likes": 4,
 "replied": false
 },
 {
@@ -277,7 +343,7 @@
 "content": "앱이 종종 접속이 안됩니다 고객센터 연결도 힘들고 화나네요",
 "version": "9.98",
 "date": "2026-12-04T04:26:18+00:00",
-"likes": 1,
+"likes": 2,
 "replied": false
 },
 {
