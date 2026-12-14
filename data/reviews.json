@@ -1,22 +1,22 @@
 {
 "meta": {
-"updated": "2026-12-13T08:36:53.405972+00:00",
+"updated": "2026-12-14T00:58:17.480497+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 1
+"new": 2
 },
 "ios": {
-"fetched": 0,
-"new": 0
+"fetched": 500,
+"new": 57
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.46,
-"ratings": 12549,
+"score": 2.4616666,
+"ratings": 12552,
 "version": "9.98"
 },
 "ios": {
@@ -27,6 +27,28 @@
 }
 },
 "reviews": [
+{
+"id": "a_b8a50164-9550-4d41-b2d6-448482cd894c",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "2020년 3월부터 꾸준히 사용했는데.. 수년간 자잘한 문제들 불평들 참아왔지만 이번만큼은 너무 짜증나 리뷰 씁니다 뭘 얼마나 건드렸길래 화면 전환할때 지체되고 취소되고.. 뭔넘의 장애들이 난무하는 건가요? 이번 일 빨리 해결 못하면 토스로 옮길것이니 빠른 조치 부탁드립니다",
+"version": "9.98",
+"date": "2026-12-12T15:49:06+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "a_45eafca5-04d9-46f7-b6a3-42db1ed7c065",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "앱이 왜 자꾸 오류나나요?? 몇일째 로그인도 안되고 지웠다 깔아도 재시도만 걸리고 로그인이 안됩니다 해결좀 빨리 해주세요!!!!!!!!!",
+"version": "",
+"date": "2026-12-12T12:22:50+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_89557210-3e33-4917-a58f-782b03718fe1",
 "store": "android",
@@ -69,6 +91,17 @@
 "version": "9.98",
 "date": "2026-12-11T06:24:18+00:00",
 "likes": 2,
+"replied": false
+},
+{
+"id": "i_14899668378",
+"store": "ios",
+"rating": 1,
+"title": "오류코드",
+"content": "오류코드 3014 계속뜸 안좋은거같음",
+"version": "12.76",
+"date": "2026-12-11T06:17:47-07:00",
+"likes": 0,
 "replied": false
 },
 {
