@@ -1,22 +1,22 @@
 {
 "meta": {
-"updated": "2026-12-15T12:41:57.524764+00:00",
+"updated": "2026-12-16T06:35:23.735920+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 3
+"new": 0
 },
 "ios": {
-"fetched": 100,
-"new": 0
+"fetched": 500,
+"new": 57
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4642262,
-"ratings": 12555,
+"score": 2.4638405,
+"ratings": 12556,
 "version": "9.98"
 },
 "ios": {
@@ -464,7 +464,7 @@
 "content": "3일째 접속이 안된다",
 "version": "",
 "date": "2026-12-04T00:21:40+00:00",
-"likes": 1,
+"likes": 2,
 "replied": false
 },
 {
