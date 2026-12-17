@@ -1,32 +1,43 @@
 {
 "meta": {
-"updated": "2026-12-17T05:55:53.146086+00:00",
+"updated": "2026-12-17T13:10:45.310037+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 1
 },
 "ios": {
-"fetched": 0,
-"new": 0
+"fetched": 500,
+"new": 56
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4679434,
-"ratings": 12561,
+"score": 2.466722,
+"ratings": 12562,
 "version": "9.98"
 },
 "ios": {
-"score": 2.49734,
-"ratings": 3199,
-"version": "12.76"
+"score": 2.49688,
+"ratings": 3200,
+"version": "12.77"
 }
 }
 },
 "reviews": [
+{
+"id": "a_b891e8e5-7d16-439f-97d6-72cf65a39f78",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "렉 겁나 쩔어요 증권어플바꿔야할듯 속터짐 로딩이하루종일",
+"version": "9.98",
+"date": "2026-12-16T10:48:07+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_1f06ca62-6cd8-476c-b103-d016aa85fd20",
 "store": "android",
@@ -750,7 +761,7 @@
 "content": "그래프 확대축소 너무 불편합니다. 뭔 터치를 이렇게 예민하고 민감하게 설정해놓을수 있죠?? 내가 원하는 크기로 조정이 너무 불편해요!!! 트레이딩뷰 그래프 한번 해보고 좀 고쳐주세요. 이런줄 알았으면 연금저축펀드 여기서 개설 안했습니다. ㅜㅜ 제발 그래프좀 편리하게 수정바랍니다.",
 "version": "9.96",
 "date": "2026-11-18T13:53:53+00:00",
-"likes": 7,
+"likes": 8,
 "replied": false
 },
 {
