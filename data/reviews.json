@@ -1,10 +1,10 @@
 {
 "meta": {
-"updated": "2026-12-17T13:10:45.310037+00:00",
+"updated": "2026-12-17T18:28:07.820800+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 1
+"new": 0
 },
 "ios": {
 "fetched": 500,
@@ -20,9 +20,9 @@
 "version": "9.98"
 },
 "ios": {
-"score": 2.49688,
-"ratings": 3200,
-"version": "12.77"
+"score": 2.49734,
+"ratings": 3199,
+"version": "12.76"
 }
 }
 },
