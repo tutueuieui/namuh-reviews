@@ -276,6 +276,11 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 .rv-f button{all:unset;cursor:pointer;font-size:14px;padding:5px 12px;border-radius:999px;background:var(--chip);color:var(--sub)}
 .rv-f button[aria-pressed="true"]{background:var(--text);color:var(--surface);font-weight:600}
 .rv-f button:focus-visible{outline:2px solid var(--android)}
+.rv-f .c{font-variant-numeric:tabular-nums;opacity:.75;margin-left:2px}
+.tone{font-size:12px;font-weight:600;padding:1px 7px;border-radius:6px;--pc:var(--sub);color:var(--pc);background:color-mix(in srgb,var(--pc) 14%,transparent)}
+.tone.t-불만{--pc:var(--bad)}
+.tone.t-요청{--pc:var(--ios)}
+.tone.t-칭찬{--pc:var(--android)}
 .ag li.pin .pill{font-size:12px;vertical-align:2px;margin-left:4px}
 .dt-q[hidden]{display:none}
 @media (max-width:860px){.rw-t{padding:12px}.rw-b{padding:0 12px 10px}.rw-row{grid-template-columns:1fr;gap:10px}}
@@ -541,11 +546,24 @@ function why(xs) {
   return `<details class="rv-why"><summary class="rw-t">순위 근거<span class="rw-s">${xs.map((x) => `${esc(shortSc(x.sc))} 종합 ${S.rank.get(x.k)}위`).join(" · ")}</span><span class="chev" aria-hidden="true"></span></summary><div class="rw-b">${xs.map((x) => `<div class="rw-row"><div class="rw-sc">${esc(shortSc(x.sc))}<span>${esc(x.sc)} × ${esc(x.t)} · 종합 ${S.rank.get(x.k)}위</span></div>${AX.map(([k, l]) => cell(x, k, l)).join("")}</div>`).join("")}<div class="rw-n">종합 = 고객 영향도 60% + 반복 발생 40% · 개선 후보 ${S.items.length}개 중 상대 순위</div></div></details>`;
 }
 
+// 리뷰 성격: 불만(지금 상태를 탓함) · 요청(정중하게 추가·개선을 바람) · 칭찬. backlog.json tone에 직접 붙인 분류가 우선, 없으면 아래 규칙으로 자동 분류
+const TONES = ["불만", "요청", "칭찬"];
+const T_PRA = ["최고", "감사", "좋아요", "좋습니다", "편해", "편하", "드디어"];
+const T_NEG = ["안되", "안 되", "안돼", "반쪽", "일부", "만 적용", "만되", "만 되", "혼재", "난리", "의미가", "꽝", "대충", "엉망", "제대로", "똑바로", "ㅉ", "왜", "언제까지", "눈뽕", "눈아", "눈이", "눈부", "부셔", "부시", "강제", "버그", "말이되", "말이 되", "미완성", "일관성", "거슬"];
+const T_REQ = ["해주세요", "해 주세요", "주시면", "주실", "추가", "있었으면", "있으면", "좋겠", "바랍니다", "바램", "안될까요", "안되나요", "부탁"];
+function autoTone(r) {
+  const t = r.title + " " + r.content, neg = T_NEG.filter((k) => t.includes(k)).length;
+  if (r.rating >= 4 && T_PRA.some((k) => t.includes(k)) && (neg === 0 || (r.rating === 5 && neg <= 1))) return "칭찬";
+  if (r.rating >= 2 && T_REQ.some((k) => t.includes(k)) && neg <= 1) return "요청";
+  return "불만";
+}
 // 직접 추가한 아젠다(backlog.json agendas): 화면을 가리지 않고 그 문제 유형 키워드가 들어간 리뷰 전체를 모음
 function pinned() {
   return S.pins.filter((p) => !["완료", "보류"].includes(p.status)).map((p) => {
     const ty = typeOf(p.type) || {}, ks = [...(ty.keywords || []), ...(p.keywords || [])];
     const rs = S.all.filter((r) => { const t = (r.title + " " + r.content).toLowerCase(); return has(t, ks) && !has(t, p.exclude); }).sort((a, b) => b.d - a.d);
+    const tone = p.tone || {};
+    rs.forEach((r) => { r.tone = TONES.includes(tone[r.id]) ? tone[r.id] : autoTone(r); r.toneAuto = !TONES.includes(tone[r.id]); });
     const scN = {};
     rs.forEach((r) => match(r, (r.title + " " + r.content).toLowerCase(), S.D.screens).forEach((s) => scN[s] = (scN[s] || 0) + 1));
     const quote = rs.flatMap((r) => requests(r).filter((q) => has(q.toLowerCase(), ks)).map((q) => ({ q, s: (r.likes || 0) * 2 + (5 - r.rating) }))).sort((a, b) => b.s - a.s)[0];
@@ -561,7 +579,7 @@ function pinSummary(a) {
   const scs = Object.entries(a.scN).sort((p, q) => q[1] - p[1]).slice(0, 6).map(([s, c]) => `${shortSc(s)} ${c}`);
   const li = (xs) => `<ul>${xs.filter(Boolean).map((w) => `<li>${esc(w)}</li>`).join("")}</ul>`;
   return `<details class="rv-why" open><summary class="rw-t">한눈에 보기<span class="rw-s">${esc(a.t)} 키워드가 들어간 리뷰 전체 · 화면 구분 없음</span><span class="chev" aria-hidden="true"></span></summary><div class="rw-b"><div class="rw-row"><div class="rw-sc">${esc(a.label)}<span>${esc(a.pin.status || "신규")}${a.pin.added ? ` · ${esc(a.pin.added)} 추가` : ""}</span></div>`
-    + `<div class="rw-c"><div class="rw-l"><em>고객 반응</em></div>${li([`평균 ★${avg(rs).toFixed(1)}`, `저평점(★1~2) ${Math.round(rs.filter((r) => r.rating <= 2).length / n * 100)}%`, `Android ${st.android} · iOS ${st.ios}`, likes ? `공감 ${likes}` : ""])}</div>`
+    + `<div class="rw-c"><div class="rw-l"><em>고객 반응</em></div>${li([TONES.map((t) => `${t} ${rs.filter((r) => r.tone === t).length}`).join(" · "), `평균 ★${avg(rs).toFixed(1)}`, `저평점(★1~2) ${Math.round(rs.filter((r) => r.rating <= 2).length / n * 100)}%`, `Android ${st.android} · iOS ${st.ios}`, likes ? `공감 ${likes}` : ""])}</div>`
     + `<div class="rw-c"><div class="rw-l"><em>반복 · 언급 화면</em></div>${li([`${mon}개월에 걸쳐 언급`, r30 ? `최근 30일 ${r30}건${r30 > p30 ? " (증가)" : r30 < p30 ? " (감소)" : ""}` : "최근 30일 언급 없음", scs.length ? `화면: ${scs.join(" · ")}` : ""])}</div></div>`
     + `${a.pin.note ? `<div class="rw-n">${esc(a.pin.note)}</div>` : ""}</div></details>`;
 }
@@ -589,8 +607,8 @@ function renderAgenda() {
   btns.forEach((b) => b.onclick = () => {
     if (b.getAttribute("aria-expanded") === "true") return close();
     const i = +b.dataset.i, a = list[i], rs = a.rs;
-    const flt = a.pin ? `<div class="rv-f" role="group" aria-label="별점 필터">${[["", "전체"], ["low", "★1~2"], ["mid", "★3"], ["high", "★4~5"]].map(([v, l]) => `<button type="button" data-f="${v}" aria-pressed="${v ? "false" : "true"}">${l}</button>`).join("")}</div>` : "";
-    const card = (r) => `<div class="dt-q" data-r="${r.rating}"><div class="meta">${stars(r.rating)}<span>${r.store === "ios" ? "iOS" : "Android"}</span><span>${fmtDate(r.d)}</span>${r.likes ? `<span>👍 ${r.likes}</span>` : ""}</div>${r.title ? `<b>${esc(r.title)}</b><br>` : ""}${esc(r.content)}</div>`;
+    const flt = a.pin ? `<div class="rv-f" role="group" aria-label="리뷰 성격 필터">${[["", "전체"], ...TONES.map((t) => [t, t])].map(([v, l]) => `<button type="button" data-f="${v}" aria-pressed="${v ? "false" : "true"}">${l} <span class="c">${v ? rs.filter((r) => r.tone === v).length : rs.length}</span></button>`).join("")}</div>` : "";
+    const card = (r) => `<div class="dt-q" data-t="${r.tone || ""}"><div class="meta">${r.tone ? `<span class="tone t-${r.tone}"${r.toneAuto ? ' title="별점·키워드로 자동 분류"' : ""}>${r.tone}${r.toneAuto ? " · 자동" : ""}</span>` : ""}${stars(r.rating)}<span>${r.store === "ios" ? "iOS" : "Android"}</span><span>${fmtDate(r.d)}</span>${r.likes ? `<span>👍 ${r.likes}</span>` : ""}</div>${r.title ? `<b>${esc(r.title)}</b><br>` : ""}${esc(r.content)}</div>`;
     pane.innerHTML = `<div class="rv-h"><div><span class="rv-k">${a.pin ? "직접 추가한 아젠다" : "우선순위"}</span><span class="n">${i + 1}</span><b><span class="ag-sc">${esc(a.label)}</span> ${esc(a.title)}</b><span class="rv-c">리뷰 ${rs.length}건</span></div><button type="button" class="rv-x" aria-label="닫기">×</button></div>`
       + (a.pin ? pinSummary(a) : why(a.xs))
       + `<div class="rv-sub">리뷰 <span id="rv-n">${rs.length}</span>건 · 최신순</div>${flt}<div id="rv-list">${rs.map(card).join("")}</div>`;
@@ -598,9 +616,9 @@ function renderAgenda() {
     pane.hidden = false;
     pane.querySelector(".rv-x").onclick = close;
     pane.querySelectorAll(".rv-f button").forEach((f) => f.onclick = () => {
-      const v = f.dataset.f, ok = (n) => !v || (v === "low" ? n <= 2 : v === "mid" ? n === 3 : n >= 4);
+      const v = f.dataset.f, ok = (t) => !v || t === v;
       pane.querySelectorAll(".rv-f button").forEach((x) => x.setAttribute("aria-pressed", x === f ? "true" : "false"));
-      let c = 0; pane.querySelectorAll("#rv-list .dt-q").forEach((q) => { const on = ok(+q.dataset.r); q.hidden = !on; c += on; });
+      let c = 0; pane.querySelectorAll("#rv-list .dt-q").forEach((q) => { const on = ok(q.dataset.t); q.hidden = !on; c += on; });
       $("rv-n").textContent = c;
     });
     if (a.pin) history.replaceState(null, "", "#ag-" + a.pin.id);
