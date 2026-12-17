@@ -215,7 +215,14 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 @media (max-width:860px){.nav .nl{display:none}.nav .ns{display:inline}.nav a{white-space:nowrap}}
 /* 모바일: 펼친 상세는 화면 끝에서 24px */
 @media (max-width:860px){.detail{padding-left:0;padding-right:0}}
+.theme-btn{all:unset;box-sizing:border-box;cursor:pointer;margin-top:auto;display:flex;align-items:center;gap:8px;padding:9px 12px;border-radius:8px;font-size:15px;color:var(--sub);transition:background .15s,color .15s}
+.theme-btn:hover{background:var(--nav-hover);color:var(--text)}
+.theme-btn:focus-visible{outline:2px solid var(--android);outline-offset:-2px}
+.theme-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;display:none}
+.theme-btn[data-m="system"] .i-system,.theme-btn[data-m="light"] .i-light,.theme-btn[data-m="dark"] .i-dark{display:block}
+@media (max-width:860px){.theme-btn{margin-top:0;flex:none;padding:8px}.theme-btn .tl{display:none}}
 </style>
+<script src="assets/theme.js"></script>
 </head>
 <body>
 <nav class="nav" aria-label="보드 전환">
