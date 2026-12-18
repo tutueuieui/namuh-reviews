@@ -1,10 +1,10 @@
 {
 "meta": {
-"updated": "2026-12-17T22:49:56.969058+00:00",
+"updated": "2026-12-18T02:22:33.835397+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 2
 },
 "ios": {
 "fetched": 500,
@@ -15,8 +15,8 @@
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.466722,
-"ratings": 12562,
+"score": 2.4696085,
+"ratings": 12564,
 "version": "9.98"
 },
 "ios": {
@@ -27,6 +27,28 @@
 }
 },
 "reviews": [
+{
+"id": "a_2e4fdc00-35a0-4986-9a2c-83d46b8c94bd",
+"store": "android",
+"rating": 5,
+"title": "",
+"content": "좋아요",
+"version": "9.98",
+"date": "2026-12-17T01:28:44+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "a_5ee4a378-acea-49c4-a6b1-72515739cb13",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "갑자기 접속이 안되고 재접속 무한 로딩이네요...",
+"version": "9.98",
+"date": "2026-12-17T00:48:42+00:00",
+"likes": 1,
+"replied": false
+},
 {
 "id": "a_b891e8e5-7d16-439f-97d6-72cf65a39f78",
 "store": "android",
