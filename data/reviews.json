@@ -1,6 +1,6 @@
 {
 "meta": {
-"updated": "2026-12-19T17:39:32.693599+00:00",
+"updated": "2026-12-19T21:22:46.273582+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
@@ -16,12 +16,12 @@
 "store_stats": {
 "android": {
 "score": 2.4573321,
-"ratings": 12571,
+"ratings": 12570,
 "version": "9.98"
 },
 "ios": {
-"score": 2.49688,
-"ratings": 3200,
+"score": 2.49609,
+"ratings": 3199,
 "version": "12.77"
 }
 }
@@ -112,6 +112,39 @@
 "content": "아니 매도를 지맘대로 하네 호가 저위에 걸어놨는데 4호가 밑에서 매도를 쳐하네 ㅋㅋ",
 "version": "9.99",
 "date": "2026-12-18T03:55:46+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "i_14927677368",
+"store": "ios",
+"rating": 5,
+"title": "업데이트 지금하고나서",
+"content": "시그템오류 뭔가뇨???!!!!",
+"version": "12.77",
+"date": "2026-12-18T01:58:10-07:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "i_14927661274",
+"store": "ios",
+"rating": 1,
+"title": "로그인 시스템 오류",
+"content": "로그인이 안 되면 어쩌자는 겁니까 금요일인데 핸드폰 껏다 켜도 시스템 오류라고 나오는데",
+"version": "12.77",
+"date": "2026-12-18T01:51:34-07:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "i_14927658281",
+"store": "ios",
+"rating": 1,
+"title": "시스템 오류 확인해주세요",
+"content": "매도해야하는데 로그인 자체가 안돼요 업데이트해도 똑같습니다",
+"version": "12.77",
+"date": "2026-12-18T01:50:21-07:00",
 "likes": 0,
 "replied": false
 },
