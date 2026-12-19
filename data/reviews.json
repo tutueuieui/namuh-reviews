@@ -1,22 +1,22 @@
 {
 "meta": {
-"updated": "2026-12-19T00:32:23.352432+00:00",
+"updated": "2026-12-19T06:15:49.181584+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 1
 },
 "ios": {
-"fetched": 500,
-"new": 56
+"fetched": 0,
+"new": 0
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4696085,
-"ratings": 12563,
+"score": 2.468386,
+"ratings": 12564,
 "version": "9.98"
 },
 "ios": {
@@ -27,6 +27,17 @@
 }
 },
 "reviews": [
+{
+"id": "a_62ef214f-37c8-4e05-a09a-5f8c2abf7f21",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "아니 매도를 지맘대로 하네 호가 저위에 걸어놨는데 4호가 밑에서 매도를 쳐하네 ㅋㅋ",
+"version": "9.99",
+"date": "2026-12-18T03:55:46+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_2e4fdc00-35a0-4986-9a2c-83d46b8c94bd",
 "store": "android",
