@@ -1,22 +1,22 @@
 {
 "meta": {
-"updated": "2026-12-20T06:24:28.951923+00:00",
+"updated": "2026-12-20T13:22:45.922094+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
 "new": 0
 },
 "ios": {
-"fetched": 0,
-"new": 0
+"fetched": 500,
+"new": 54
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4573321,
-"ratings": 12570,
+"score": 2.4592347,
+"ratings": 12572,
 "version": "9.98"
 },
 "ios": {
