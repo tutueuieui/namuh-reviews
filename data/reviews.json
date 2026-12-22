@@ -1,32 +1,76 @@
 {
 "meta": {
-"updated": "2026-12-21T19:01:18.452643+00:00",
+"updated": "2026-12-22T01:28:47.850257+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 3
 },
 "ios": {
 "fetched": 500,
-"new": 54
+"new": 55
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4613466,
-"ratings": 12573,
+"score": 2.460199,
+"ratings": 12576,
 "version": "9.98"
 },
 "ios": {
-"score": 2.49547,
+"score": 2.49579,
 "ratings": 3203,
 "version": "12.77"
 }
 }
 },
 "reviews": [
+{
+"id": "a_9f965ff0-5830-4414-a4bb-7128e50288f0",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "개발자 느개미가 살자해서 만든듯 고개센터 전화 안받고 렉 겁나게 걸리고 쓰레기임",
+"version": "9.98",
+"date": "2026-12-21T00:26:55+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "a_6c84b0e1-0197-48b7-9281-75965e23e5d8",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "개장을 했는데 재부팅해라 와이파이꺼봐라 데이터꺼봐라 별짓을해도 안됨 도무지가 공지도 없고 손해배상해줄래?",
+"version": "9.98",
+"date": "2026-12-20T23:17:37+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "a_77334968-6e98-4ee0-a741-c1060b79e85e",
+"store": "android",
+"rating": 4,
+"title": "",
+"content": "시장 밴치마크와 내 수익률을 비교 할 수 있는 기능이 좋았었는데 부활좀 시켜주세요",
+"version": "8.89",
+"date": "2026-12-20T20:20:49+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "i_14937088942",
+"store": "ios",
+"rating": 2,
+"title": "거의 4-5년째 쓰고 있는데",
+"content": "제발제발.... 인터페이스 바꿀 거면 이전 인터페이스를 선택할 수 있게 해 주세요.\n보기 편한 거랑 익숙해서 빠르게 누를 수 있는 거랑 뭐가 더 중요한지 아시잖아요?\n신규 고객보다 기존 고객 이탈이 더 걱정 안되시나요? \n거의 3억 넣어놨다가 이젠 채권이랑 ETF 4천 남기고 다 뺐어요. \n무슨 분기별 행사입니까?",
+"version": "12.77",
+"date": "2026-12-20T07:18:43-07:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_4e1d2c95-aabf-44fc-9f5d-4c7af6a20f99",
 "store": "android",
@@ -57,7 +101,7 @@
 "content": "뭐만하면 시스템오류로 맨날 로그인 안되고 급할때 반응도 느려서 제때 주식 팔지도못하고 오류가 너무 잦아서 호가창도 이상하고 쓰레기앱",
 "version": "9.98",
 "date": "2026-12-18T10:02:06+00:00",
-"likes": 1,
+"likes": 2,
 "replied": false
 },
 {
