@@ -1,14 +1,14 @@
 {
 "meta": {
-"updated": "2026-12-22T16:49:49.377332+00:00",
+"updated": "2026-12-22T22:00:19.719548+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 1
+"new": 0
 },
 "ios": {
-"fetched": 350,
-"new": 0
+"fetched": 500,
+"new": 54
 }
 },
 "android_id": "com.wooriwm.txsmart",
@@ -68,6 +68,17 @@
 "content": "개발자 느개미가 살자해서 만든듯 고개센터 전화 안받고 렉 겁나게 걸리고 쓰레기임",
 "version": "9.98",
 "date": "2026-12-21T00:26:55+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "i_14939915515",
+"store": "ios",
+"rating": 1,
+"title": "소수점과 온주 왜 갑자기 합치나요?",
+"content": "분리되서 관리하고 싶습니다",
+"version": "12.77",
+"date": "2026-12-21T00:04:23-07:00",
 "likes": 0,
 "replied": false
 },
