@@ -1,32 +1,43 @@
 {
 "meta": {
-"updated": "2026-12-23T02:25:03.386513+00:00",
+"updated": "2026-12-23T10:08:33.141928+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 1
 },
 "ios": {
-"fetched": 500,
-"new": 53
+"fetched": 150,
+"new": 0
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4614108,
-"ratings": 12579,
+"score": 2.4589212,
+"ratings": 12578,
 "version": "9.98"
 },
 "ios": {
-"score": 2.49485,
-"ratings": 3205,
+"score": 2.49579,
+"ratings": 3203,
 "version": "12.77"
 }
 }
 },
 "reviews": [
+{
+"id": "a_cd83ca78-3905-4f10-aa58-ccd6ba713421",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "안열려",
+"version": "9.99",
+"date": "2026-12-22T03:33:47+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_70bc6de6-de8d-4422-9268-d6b991ec18bb",
 "store": "android",
@@ -145,7 +156,7 @@
 "content": "뭐만하면 시스템오류로 맨날 로그인 안되고 급할때 반응도 느려서 제때 주식 팔지도못하고 오류가 너무 잦아서 호가창도 이상하고 쓰레기앱",
 "version": "9.98",
 "date": "2026-12-18T10:02:06+00:00",
-"likes": 2,
+"likes": 3,
 "replied": false
 },
 {
@@ -1003,7 +1014,7 @@
 "content": "그래프 확대축소 너무 불편합니다. 뭔 터치를 이렇게 예민하고 민감하게 설정해놓을수 있죠?? 내가 원하는 크기로 조정이 너무 불편해요!!! 트레이딩뷰 그래프 한번 해보고 좀 고쳐주세요. 이런줄 알았으면 연금저축펀드 여기서 개설 안했습니다. ㅜㅜ 제발 그래프좀 편리하게 수정바랍니다.",
 "version": "9.96",
 "date": "2026-11-18T13:53:53+00:00",
-"likes": 8,
+"likes": 9,
 "replied": false
 },
 {
