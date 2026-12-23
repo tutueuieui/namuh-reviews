@@ -1,6 +1,6 @@
 {
 "meta": {
-"updated": "2026-12-22T22:00:19.719548+00:00",
+"updated": "2026-12-23T02:25:03.386513+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
@@ -8,20 +8,20 @@
 },
 "ios": {
 "fetched": 500,
-"new": 54
+"new": 53
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.460199,
-"ratings": 12580,
+"score": 2.4614108,
+"ratings": 12579,
 "version": "9.98"
 },
 "ios": {
-"score": 2.49579,
-"ratings": 3203,
+"score": 2.49485,
+"ratings": 3205,
 "version": "12.77"
 }
 }
