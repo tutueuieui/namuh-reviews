@@ -139,9 +139,9 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 .nav .ns{display:none}
 @media (max-width:860px){.nav .nl{display:none}.nav .ns{display:inline}.nav a{white-space:nowrap}}
 
-/* 만족도 5단계: 불만족은 빨강, 만족은 초록, 보통은 회색 */
-:root{--s1:#d9443b;--s2:#efa19b;--s3:#cdd2da;--s4:#8fd0ae;--s5:#1a9b5e;--s-ink:#17191d}
-@media (prefers-color-scheme: dark){:root{--s1:#ff6b61;--s2:#96504b;--s3:#4a505b;--s4:#2c7450;--s5:#3cc382}}
+/* 만족도 5단계: 초록 한 가지 색, 만족할수록 진하게(다크모드는 밝게) */
+:root{--s1:#c9e8d6;--s2:#94d2b0;--s3:#55b582;--s4:#1a9b5e;--s5:#0a5c36;--mute:#cdd2da}
+@media (prefers-color-scheme: dark){:root{--s1:#264a39;--s2:#2d6d4e;--s3:#369666;--s4:#4fc48c;--s5:#aaf0cb;--mute:#4a505b}}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
 .grid2 .panel{margin:0}
 .sat{display:grid;grid-template-columns:84px minmax(0,1fr) 92px;gap:12px;align-items:center;width:100%;padding:9px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
@@ -206,7 +206,7 @@ button:focus-visible{outline:2px solid var(--android);outline-offset:2px}
     </section>
     <section class="card panel">
       <div class="panel-head"><h2>일별 의견 수</h2></div>
-      <div class="lg"><span><i style="background:var(--android)"></i>내용 있는 의견</span><span><i style="background:var(--s3)"></i>내용 없음·테스트</span></div>
+      <div class="lg"><span><i style="background:var(--android)"></i>내용 있는 의견</span><span><i style="background:var(--mute)"></i>내용 없음·테스트</span></div>
       <svg id="trend" role="img" aria-label="일별 의견 수"></svg>
     </section>
   </div>
@@ -294,7 +294,7 @@ function trend(all) {
     const x = P.l + i * bw + bw * .18, w = bw * .64, md = (+r.d.slice(5, 7)) + "/" + (+r.d.slice(8));
     g += `<g><title>${md} · 내용 있는 의견 ${r.a}건, 내용 없음·테스트 ${r.b}건</title><rect x="${P.l + i * bw}" y="${P.t}" width="${bw}" height="${ih}" fill="transparent"/>`;
     if (r.a) g += `<rect x="${x}" y="${y(r.a)}" width="${w}" height="${y(0) - y(r.a)}" rx="2" fill="var(--android)"/>`;
-    if (r.b) g += `<rect x="${x}" y="${y(r.a + r.b)}" width="${w}" height="${Math.max(1, y(r.a) - y(r.a + r.b) - (r.a ? 2 : 0))}" rx="2" fill="var(--s3)"/>`;
+    if (r.b) g += `<rect x="${x}" y="${y(r.a + r.b)}" width="${w}" height="${Math.max(1, y(r.a) - y(r.a + r.b) - (r.a ? 2 : 0))}" rx="2" fill="var(--mute)"/>`;
     g += `</g>`;
     if (i % step === 0) g += `<text x="${x + w / 2}" y="${H - 6}" font-size="12" fill="var(--faint)" text-anchor="middle">${md}</text>`;
   });
