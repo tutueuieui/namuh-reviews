@@ -1,6 +1,6 @@
 {
 "meta": {
-"updated": "2026-12-23T23:00:01.814083+00:00",
+"updated": "2026-12-24T03:18:56.843658+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
@@ -15,8 +15,8 @@
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4589212,
-"ratings": 12577,
+"score": 2.461028,
+"ratings": 12578,
 "version": "9.99"
 },
 "ios": {
