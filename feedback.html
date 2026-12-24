@@ -139,9 +139,9 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 .nav .ns{display:none}
 @media (max-width:860px){.nav .nl{display:none}.nav .ns{display:inline}.nav a{white-space:nowrap}}
 
-/* 만족도 5단계. 라이트: 전체 리뷰 탭 막대 색(#1a9b5e) 기준, 만족할수록 진하게 / 다크: 디자인시스템 NVibrant 80·70·50·40·10, 만족할수록 밝게 */
+/* 만족도 5단계. 전체 리뷰 탭 막대 색(라이트 #1a9b5e, 다크 #3cc382)을 '만족'에 두고, 만족할수록 라이트는 진하게·다크는 밝게 */
 :root{--s1:#bfe3ce;--s2:#8ccfab;--s3:#52b480;--s4:#1a9b5e;--s5:#0a5c36;--day:#1a9b5e;--mute:#cdd2da}
-@media (prefers-color-scheme: dark){:root{--s1:#3c9800;--s2:#50a802;--s3:#8bd62f;--s4:#b1f54d;--s5:#e3ffa8;--day:#8bd62f;--mute:#4a505b}}
+@media (prefers-color-scheme: dark){:root{--s1:#25523c;--s2:#297552;--s3:#309a68;--s4:#3cc382;--s5:#a8efca;--day:#3cc382;--mute:#4a505b}}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
 .grid2 .panel{margin:0}
 .sat{display:grid;grid-template-columns:84px minmax(0,1fr) 92px;gap:12px;align-items:center;width:100%;padding:9px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
