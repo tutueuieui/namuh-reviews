@@ -139,9 +139,9 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 .nav .ns{display:none}
 @media (max-width:860px){.nav .nl{display:none}.nav .ns{display:inline}.nav a{white-space:nowrap}}
 
-/* 만족도 5단계. 전체 리뷰 탭 막대 색(라이트 #1a9b5e, 다크 #3cc382)을 '만족'에 두고, 만족할수록 라이트는 진하게·다크는 밝게 */
-:root{--s1:#bfe3ce;--s2:#8ccfab;--s3:#52b480;--s4:#1a9b5e;--s5:#0a5c36;--day:#1a9b5e;--t1:#d9443b;--t2:#f0934a;--t3:#f4d264;--t4:#93d3a0;--t5:#1a9b5e;--t-ink:#fff;--mute:#cdd2da}
-@media (prefers-color-scheme: dark){:root{--s1:#25523c;--s2:#297552;--s3:#309a68;--s4:#3cc382;--s5:#a8efca;--day:#3cc382;--t1:#f0655b;--t2:#eb9a55;--t3:#e6c75a;--t4:#a6dcae;--t5:#2fae70;--t-ink:#111317;--mute:#4a505b}}
+/* 만족도 1~5점: 빨강→주황→노랑→연두→초록 (분포·주제별·목록 공통) */
+:root{--day:#1a9b5e;--t1:#d9443b;--t2:#f0934a;--t3:#f4d264;--t4:#93d3a0;--t5:#1a9b5e;--t-ink:#fff;--mute:#cdd2da}
+@media (prefers-color-scheme: dark){:root{--day:#3cc382;--t1:#f0655b;--t2:#eb9a55;--t3:#e6c75a;--t4:#a6dcae;--t5:#2fae70;--t-ink:#111317;--mute:#4a505b}}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
 .grid2 .panel{margin:0}
 .sat{display:grid;grid-template-columns:84px minmax(0,1fr) 92px;gap:12px;align-items:center;width:100%;padding:9px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
@@ -280,7 +280,7 @@ function kpi(all, a) {
 
 function sat(a) {
   const sc = a.filter((r) => r.score), n = (k) => sc.filter((r) => r.score === k).length, max = Math.max(1, ...LV.map(([k]) => n(k)));
-  $("sat").innerHTML = LV.map(([k, l]) => `<button class="sat ${S.score === k ? "on" : ""}" data-k="${k}" aria-pressed="${S.score === k}"><span class="n">${l}</span><span class="bar"><span style="width:${n(k) / max * 100}%;background:var(--s${k})"></span></span><span class="v">${n(k)}건 · ${pct(n(k), sc.length)}%</span></button>`).join("");
+  $("sat").innerHTML = LV.map(([k, l]) => `<button class="sat ${S.score === k ? "on" : ""}" data-k="${k}" aria-pressed="${S.score === k}"><span class="n">${l}</span><span class="bar"><span style="width:${n(k) / max * 100}%;background:var(--t${k})"></span></span><span class="v">${n(k)}건 · ${pct(n(k), sc.length)}%</span></button>`).join("");
   $("sat").querySelectorAll("button").forEach((b) => b.onclick = () => go({ score: S.score === +b.dataset.k ? 0 : +b.dataset.k }));
 }
 
@@ -332,7 +332,7 @@ function list() {
   $("filt").innerHTML = `<span>${c.length ? c.join(" · ") + " · " : ""}의견 <b>${a.length}</b>건</span>` + (c.length ? `<button class="clear" id="clr">필터 해제</button>` : "");
   if (c.length) $("clr").onclick = () => go({ topic: "", score: 0 });
   const hl = (s) => { s = esc(s); return q ? s.replace(new RegExp(esc(q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), (m) => `<mark>${m}</mark>`) : s; };
-  $("list").innerHTML = a.length ? a.slice(0, S.shown).map((r) => `<article class="rv"><div class="top"><span class="sdot" style="background:var(--${r.platform})" title="${PF[r.platform]}"></span><span class="badge">${r.score ? `<i style="background:var(--s${r.score})"></i>${NAME[r.score]} ${r.score}점` : "만족도 없음"}</span><span>${dot(day(r))}</span><span class="stag">${esc(r.topic)}</span></div><div class="c">${hl(r.text)}</div></article>`).join("") : `<div class="empty">조건에 맞는 의견이 없어요</div>`;
+  $("list").innerHTML = a.length ? a.slice(0, S.shown).map((r) => `<article class="rv"><div class="top"><span class="sdot" style="background:var(--${r.platform})" title="${PF[r.platform]}"></span><span class="badge">${r.score ? `<i style="background:var(--t${r.score})"></i>${NAME[r.score]} ${r.score}점` : "만족도 없음"}</span><span>${dot(day(r))}</span><span class="stag">${esc(r.topic)}</span></div><div class="c">${hl(r.text)}</div></article>`).join("") : `<div class="empty">조건에 맞는 의견이 없어요</div>`;
   $("more").hidden = a.length <= S.shown;
 }
 
