@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>고객 의견 보드</title>
+<link rel="icon" type="image/png" href="assets/app-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --bg:#f5f6f8; --surface:#fff; --line:#e7e9ee; --text:#17191d; --sub:#646b77; --faint:#9aa1ad;
+  --android:#1a9b5e; --android-soft:#e6f5ed;
+  --ios:#2f62e6; --ios-soft:#e9effd;
+  --heat:47,98,230; --good:26,155,94;
+  --bad:#e0483e; --star:#f2a516; --chip:#f0f2f5;
+  --nav-hover:#eceef2; --nav-on:#e4e7ec; --mark:#fff0a8; --warm:#fff7e0; --quote:#f8f9fb;
+  --inv:#fff; --inv-sub:#c9ced6;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme: dark){
+:root{
+  --bg:#111317; --surface:#1a1d22; --line:#2c3038; --text:#e9ebef; --sub:#a3aab5; --faint:#6f7682;
+  --android:#3cc382; --android-soft:#173225;
+  --ios:#7397ff; --ios-soft:#1c2748;
+  --heat:96,136,255; --good:60,195,130;
+  --bad:#ff6b61; --mid:#f0b43a; --star:#f5b335; --chip:#252930;
+  --nav-hover:#1f2329; --nav-on:#2a2f37; --mark:#5c4a0c; --warm:#3a3117; --quote:#22262c;
+  --inv:#111317; --inv-sub:#4b515b;
+}
+img{opacity:.95}
+.ctag{color:color-mix(in srgb,var(--cc) 55%,#fff) !important;background:color-mix(in srgb,var(--cc) 24%,transparent) !important}
+}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:36px 16px 80px}
+a{color:inherit}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.team{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 6px;letter-spacing:-.01em}
+h1{font-size:34px;line-height:1.25;margin:0 0 6px;letter-spacing:-.03em;font-weight:800}
+.nav{position:fixed;left:0;top:0;bottom:0;width:216px;background:var(--bg);padding:24px 12px;display:flex;flex-direction:column;gap:2px;z-index:20}
+.nav .brand{display:flex;align-items:center;gap:10px;padding:0 10px 22px;font-size:17px;font-weight:700;color:var(--text);letter-spacing:-.02em}
+.nav .brand img{width:30px;height:30px;border-radius:8px;flex:none;display:block}
+.nav a{display:block;padding:9px 12px;border-radius:8px;font-size:18px;font-weight:500;color:var(--sub);text-decoration:none;transition:background .15s,color .15s}
+.nav a:hover{background:var(--nav-hover);color:var(--text)}
+.nav a.on{background:var(--nav-on);color:var(--text);font-weight:800}
+body{padding-left:216px}
+@media (max-width:860px){body{padding-left:0}.nav{position:sticky;bottom:auto;width:auto;flex-direction:row;align-items:center;gap:4px;padding:8px 16px}.nav .brand{padding:0 6px 0 0}.nav .brand span{display:none}.nav .brand img{width:28px;height:28px}.nav a{flex:1;text-align:center;font-size:14px;padding:8px}}
+.updated{color:var(--sub);font-size:14px;display:flex;flex-wrap:wrap;gap:0 6px;margin-top:2px}
+.updated .sep{color:var(--faint)}
+@media (max-width:600px){.updated{flex-direction:column}.updated .sep{display:none}}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.card{background:var(--surface);border-radius:14px}
+.panel{padding:22px 24px;margin-bottom:16px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+h2{font-size:21px;margin:0;font-weight:700;letter-spacing:-.02em}
+.hint{font-size:14px;color:var(--faint)}
+.seg .cnt{font-size:12px;font-weight:500;color:var(--faint);font-variant-numeric:tabular-nums;margin-left:2px}
+.seg button.on .cnt{color:var(--sub)}
+.panel-head.inline{justify-content:flex-start;align-items:baseline;gap:4px 12px}
+.seg{display:inline-flex;background:var(--chip);border-radius:9px;padding:3px}
+.seg button{border:0;background:none;color:var(--sub);font:inherit;font-size:15px;padding:6px 14px;border-radius:7px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.seg button.on{background:var(--surface);color:var(--text);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.seg button .dot{width:7px;height:7px;border-radius:50%}
+
+/* KPI */
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:20px 8px;margin-bottom:16px}
+.kpi > div{padding:2px 20px}
+.kpi > div + div{border-left:1px solid var(--chip)}
+.kpi .l{font-size:14px;color:var(--sub)}
+.kpi .v{font-size:28px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.kpi .unit{font-size:.6em;font-weight:600;margin-left:2px;color:var(--sub)}
+.kpi .s{font-size:13px;color:var(--faint)}
+
+.hot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hcard{background:var(--quote);border-radius:12px;padding:14px 16px;cursor:pointer;border:2px solid transparent;transition:border-color .15s}
+.hcard:hover{border-color:var(--line)}
+.hcard.on{border-color:var(--text)}
+.hcard .rk{display:inline-flex;width:24px;height:24px;border-radius:6px;background:var(--text);color:var(--inv);font-size:14px;font-weight:700;align-items:center;justify-content:center;margin-right:8px;vertical-align:1px}
+.hcard .tt{font-size:18px;font-weight:700;line-height:1.4}
+.hcard .tt span{color:var(--faint);font-weight:500;margin:0 2px}
+.hcard .tt .rk{color:var(--inv);font-weight:700;margin:0 10px 0 0}
+.hcard .mt{font-size:15px;color:var(--sub);margin:4px 0 8px;font-variant-numeric:tabular-nums}
+.hcard .mt b{color:var(--bad);font-weight:600}
+.hcard .qt{font-size:16px;line-height:1.55;color:var(--text);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* 2단 */
+.bar{height:8px;background:var(--chip);border-radius:4px;overflow:hidden}
+.bar span{display:block;height:100%;border-radius:4px}
+
+/* 요청 */
+.stars{letter-spacing:1px;font-size:14px;color:var(--star)}
+.stars .off{color:var(--line)}
+.ctag{border-radius:5px;padding:1px 7px;font-size:13px;font-weight:600}
+.stag{border-radius:5px;padding:1px 7px;font-size:13px;background:var(--chip);color:var(--sub)}
+.more{margin:14px auto 0;display:block;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;padding:9px 20px;border-radius:9px;cursor:pointer}
+.more[hidden],.detail[hidden],.hot[hidden],.hot-h[hidden]{display:none}
+
+/* 목록 */
+.sec-head{display:flex;align-items:baseline;gap:12px;margin:36px 2px 12px}
+.sec-head h2{margin:0}
+.lbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:14px 18px;margin-bottom:12px}
+input[type=search]{flex:1;min-width:180px;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:9px;padding:9px 14px;font:inherit;font-size:15px;outline:none}
+input[type=search]:focus{border-color:var(--text)}
+input[type=search]{padding-left:42px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239aa1ad' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:14px center;background-size:18px}
+@media (prefers-color-scheme: dark){input[type=search]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236f7682' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E")}}
+.btn{border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-size:14px;font-weight:600;padding:8px 14px;border-radius:9px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{background:var(--chip)}
+.filt{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--sub);flex-wrap:wrap;margin:0 0 12px}
+.filt:empty{display:none}
+.filt b{color:var(--text)}
+.clear{border:0;background:var(--chip);color:var(--sub);border-radius:6px;font:inherit;font-size:14px;padding:3px 8px;cursor:pointer}
+.list{background:var(--surface);border-radius:14px;overflow:hidden}
+.rv{padding:20px 24px}
+.rv + .rv{border-top:1px solid var(--line)}
+.rv .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--sub)}
+.rv .t{font-weight:600;font-size:17px;margin-top:12px}
+.rv .c{margin-top:12px;font-size:17px;font-weight:500;line-height:1.65;white-space:pre-wrap;word-break:break-word}
+.rv .t + .c{margin-top:4px}
+.rv .sdot{width:7px;height:7px;border-radius:50%;display:inline-block}
+mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
+.empty{padding:40px;text-align:center;color:var(--sub)}
+.note{font-size:14px;color:var(--faint);margin-top:28px;text-align:center;line-height:1.7}
+
+@media (max-width:860px){
+    .kpi{grid-template-columns:repeat(2,1fr);row-gap:16px}
+  .kpi > div:nth-child(3){border-left:0}
+  .panel{padding:20px 18px}
+  }
+.totop{position:fixed;right:24px;bottom:24px;z-index:30;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--text);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s,background .15s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{box-shadow:0 6px 18px rgba(0,0,0,.16)}
+@media (prefers-color-scheme: light){.totop{background:#fff;border-color:transparent;box-shadow:0 2px 12px rgba(0,0,0,.12)}.totop:hover{background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.16)}}
+@media (prefers-color-scheme: dark){.totop:hover{background:var(--chip)}}
+.totop:focus-visible{outline:2px solid var(--ios);outline-offset:2px}
+.totop svg{width:20px;height:20px}
+@media (max-width:860px){.totop{right:16px;bottom:16px;width:44px;height:44px}}
+.nav .ns{display:none}
+@media (max-width:860px){.nav .nl{display:none}.nav .ns{display:inline}.nav a{white-space:nowrap}}
+
+/* 만족도 5단계: 불만족은 빨강, 만족은 초록, 보통은 회색 */
+:root{--s1:#d9443b;--s2:#efa19b;--s3:#cdd2da;--s4:#8fd0ae;--s5:#1a9b5e;--s-ink:#17191d}
+@media (prefers-color-scheme: dark){:root{--s1:#ff6b61;--s2:#96504b;--s3:#4a505b;--s4:#2c7450;--s5:#3cc382}}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
+.grid2 .panel{margin:0}
+.sat{display:grid;grid-template-columns:84px minmax(0,1fr) 92px;gap:12px;align-items:center;width:100%;padding:9px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.sat .bar{height:12px}
+.sat .v,.tp .v,.tp .a{text-align:right;color:var(--sub);font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sat:hover .n,.tp:hover .n{text-decoration:underline;text-underline-offset:3px}
+.sat.on .n,.tp.on .n{font-weight:700}
+#trend{width:100%;height:220px;display:block}
+.tp{display:grid;grid-template-columns:168px minmax(0,1fr) 56px 56px;gap:14px;align-items:center;width:calc(100% + 24px);margin:0 -12px;padding:11px 12px;border:0;border-radius:8px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.tp:hover,.tp.on{background:var(--quote)}
+.tp.none{color:var(--faint);margin-top:6px}
+.tp .n{font-size:16px}
+.stack{display:flex;gap:2px;height:14px}
+.stack span{height:100%;border-radius:3px;min-width:3px}
+.lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--sub);margin-bottom:10px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.badge{border-radius:5px;padding:1px 8px;font-size:13px;font-weight:600;color:var(--text);background:var(--chip);display:inline-flex;align-items:center;gap:6px}
+.badge i{width:8px;height:8px;border-radius:50%}
+button.hcard{font:inherit;color:inherit;text-align:left}
+button:focus-visible{outline:2px solid var(--android);outline-offset:2px}
+.filt{scroll-margin-top:72px}
+@media (max-width:860px){
+  .grid2{grid-template-columns:1fr}
+  .sat{grid-template-columns:76px minmax(0,1fr) 84px}
+  .tp{grid-template-columns:minmax(0,1fr) auto 48px;gap:6px 10px}
+  .tp .stack{grid-column:1/-1;grid-row:2;height:10px}
+  .rv{padding:18px}
+}
+@media (max-width:480px){.nav{gap:2px;padding:8px 12px}.nav a{flex:1 1 auto;padding:8px 4px}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="보드 전환">
+  <div class="brand"><img src="assets/app-icon.jpg" alt=""><span>나무증권 리뷰</span></div>
+  <a href="./"><span class="nl">전체 리뷰</span><span class="ns">전체</span></a>
+  <a href="design.html"><span class="nl">디자인·사용성 VOC</span><span class="ns">디자인 VOC</span></a>
+  <a href="backlog.html"><span class="nl">개선 백로그</span><span class="ns">백로그</span></a>
+  <a class="on" aria-current="page" href="feedback.html"><span class="nl">고객 의견</span><span class="ns">의견</span></a>
+</nav>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>고객 의견</h1>
+      <div class="team">코어뱅킹UX부 디자인팀</div>
+      <div class="updated" id="updated">불러오는 중…</div>
+    </div>
+    <div class="tools">
+      <div class="seg" id="f-store" aria-label="플랫폼">
+        <button data-v="" class="on">전체</button>
+        <button data-v="android"><span class="dot" style="background:var(--android)"></span>Android</button>
+        <button data-v="ios"><span class="dot" style="background:var(--ios)"></span>iOS</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="card kpi" id="kpi"></section>
+
+  <div class="grid2">
+    <section class="card panel">
+      <div class="panel-head"><h2>만족도 분포</h2></div>
+      <div id="sat"></div>
+    </section>
+    <section class="card panel">
+      <div class="panel-head"><h2>일별 의견 수</h2></div>
+      <div class="lg"><span><i style="background:var(--android)"></i>내용 있는 의견</span><span><i style="background:var(--s3)"></i>내용 없음·테스트</span></div>
+      <svg id="trend" role="img" aria-label="일별 의견 수"></svg>
+    </section>
+  </div>
+
+  <section class="card panel">
+    <div class="panel-head inline"><h2>많이 나온 주제 TOP 3</h2><span class="hint">누르면 아래에 의견이 모여요</span></div>
+    <div class="hot" id="hot"></div>
+  </section>
+
+  <section class="card panel">
+    <div class="panel-head"><h2>주제별 만족도</h2></div>
+    <div class="lg" id="lg"></div>
+    <div id="topics"></div>
+  </section>
+
+  <div class="sec-head"><h2>전체 의견</h2></div>
+  <section class="card lbar">
+    <input type="search" id="f-q" aria-label="의견 검색" placeholder="의견 검색 (예: 손익, 차트, 연금)">
+    <div class="seg" id="f-sort" aria-label="정렬">
+      <button data-v="new" class="on">최신순</button><button data-v="low">낮은 만족도순</button>
+    </div>
+  </section>
+  <div class="filt" id="filt"></div>
+  <div class="list" id="list"></div>
+  <button class="more" id="more" hidden>더 보기</button>
+
+  <p class="note">만족도는 1~5점이고, 0~10점 추천 의향으로 계산하는 NPS와는 다른 점수예요<br>주제는 의견을 읽고 하나씩만 붙였어요. 두 가지를 함께 말한 의견은 더 큰 쪽으로 분류했어요</p>
+</div>
+
+<script>
+const LV = [[5,"매우만족"],[4,"만족"],[3,"보통"],[2,"불만족"],[1,"매우불만족"]];
+const NAME = Object.fromEntries(LV), PF = { android: "Android", ios: "iOS" };
+const BLANK = "내용 없음·테스트", SIDE = ["기타", "칭찬"];
+const REP = { "잔고·손익 조회": "각 계좌당", "찾기·사용 어려움": "뭐 어디", "차트·종목 정보": "국내 주식 차트", "오류·속도·접속": "시스템 오류" };
+const S = { all: [], store: "", topic: "", score: 0, q: "", sort: "new", shown: 20 };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
+const day = (r) => r.date.slice(0, 10);
+const dot = (s) => s.replace(/-/g, ".");
+const avg = (a) => { const b = a.filter((r) => r.score); return b.length ? (b.reduce((s, r) => s + r.score, 0) / b.length).toFixed(2) : "–"; };
+const pct = (n, d) => d ? Math.round(n / d * 100) : 0;
+const scope = () => S.all.filter((r) => !S.store || r.platform === S.store);
+const real = (a) => a.filter((r) => r.topic !== BLANK);
+
+fetch("data/feedback.json?" + Date.now()).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+  S.all = d.items;
+  const ds = d.items.map(day).sort();
+  $("updated").innerHTML = `<span>의견 ${dot(ds[0])}부터 ${dot(ds.at(-1))}까지</span><span class="sep">·</span><span>${esc(d.meta.source)}에서 ${dot(d.meta.fetched)}에 가져옴</span>`;
+  $("lg").innerHTML = LV.map(([n, l]) => `<span><i style="background:var(--s${n})"></i>${l}</span>`).join("");
+  render();
+}).catch((e) => { console.error(e); $("updated").textContent = "데이터를 불러오지 못했어요"; });
+
+function render() {
+  const all = scope(), a = real(all);
+  kpi(all, a); sat(a); trend(all); topics(all, a); list();
+}
+
+function kpi(all, a) {
+  const sc = a.filter((r) => r.score), lo = sc.filter((r) => r.score <= 2).length, hi = sc.filter((r) => r.score >= 4).length;
+  const t = (l, v, u, s) => `<div><div class="l">${l}</div><div class="v">${v}<span class="unit">${u}</span></div><div class="s">${s}</div></div>`;
+  $("kpi").innerHTML =
+    t("내용 있는 의견", a.length, "건", `전체 ${all.length}건 중 ${all.length - a.length}건 제외`)
+    + t("평균 만족도", avg(a), "/ 5점", `제외 전 ${avg(all)}점`)
+    + t("불만족", pct(lo, sc.length), "%", `1~2점 ${lo}건`)
+    + t("만족", pct(hi, sc.length), "%", `4~5점 ${hi}건`);
+}
+
+function sat(a) {
+  const sc = a.filter((r) => r.score), n = (k) => sc.filter((r) => r.score === k).length, max = Math.max(1, ...LV.map(([k]) => n(k)));
+  $("sat").innerHTML = LV.map(([k, l]) => `<button class="sat ${S.score === k ? "on" : ""}" data-k="${k}" aria-pressed="${S.score === k}"><span class="n">${l}</span><span class="bar"><span style="width:${n(k) / max * 100}%;background:var(--s${k})"></span></span><span class="v">${n(k)}건 · ${pct(n(k), sc.length)}%</span></button>`).join("");
+  $("sat").querySelectorAll("button").forEach((b) => b.onclick = () => go({ score: S.score === +b.dataset.k ? 0 : +b.dataset.k }));
+}
+
+function trend(all) {
+  const svg = $("trend"), W = svg.clientWidth || 500, H = 220, P = { l: 26, r: 4, t: 18, b: 26 };
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const ds = [], src = S.all.map(day).sort();
+  for (let t = Date.parse(src[0]); t <= Date.parse(src.at(-1)); t += 864e5) ds.push(new Date(t).toISOString().slice(0, 10));
+  const rows = ds.map((d) => { const x = all.filter((r) => day(r) === d), a = real(x).length; return { d, a, b: x.length - a }; });
+  const max = Math.max(5, ...rows.map((r) => r.a + r.b)), top = Math.ceil(max / 10) * 10, ih = H - P.t - P.b, bw = (W - P.l - P.r) / ds.length;
+  const y = (v) => P.t + ih - v / top * ih, step = Math.ceil(ds.length / Math.max(3, Math.floor(W / 62)));
+  let g = "";
+  for (let v = 0; v <= top; v += 10) g += `<line x1="${P.l}" x2="${W - P.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${P.l - 6}" y="${y(v) + 4}" font-size="12" fill="var(--faint)" text-anchor="end">${v}</text>`;
+  rows.forEach((r, i) => {
+    const x = P.l + i * bw + bw * .18, w = bw * .64, md = (+r.d.slice(5, 7)) + "/" + (+r.d.slice(8));
+    g += `<g><title>${md} · 내용 있는 의견 ${r.a}건, 내용 없음·테스트 ${r.b}건</title><rect x="${P.l + i * bw}" y="${P.t}" width="${bw}" height="${ih}" fill="transparent"/>`;
+    if (r.a) g += `<rect x="${x}" y="${y(r.a)}" width="${w}" height="${y(0) - y(r.a)}" rx="2" fill="var(--android)"/>`;
+    if (r.b) g += `<rect x="${x}" y="${y(r.a + r.b)}" width="${w}" height="${Math.max(1, y(r.a) - y(r.a + r.b) - (r.a ? 2 : 0))}" rx="2" fill="var(--s3)"/>`;
+    g += `</g>`;
+    if (i % step === 0) g += `<text x="${x + w / 2}" y="${H - 6}" font-size="12" fill="var(--faint)" text-anchor="middle">${md}</text>`;
+  });
+  svg.innerHTML = g;
+}
+
+function topics(all, a) {
+  const by = {}; a.forEach((r) => (by[r.topic] ||= []).push(r));
+  const ks = Object.keys(by).sort((p, q) => SIDE.includes(p) - SIDE.includes(q) || by[q].length - by[p].length);
+  const max = Math.max(1, ...ks.map((k) => by[k].length));
+  $("hot").innerHTML = ks.filter((k) => !SIDE.includes(k)).slice(0, 3).map((k, i) => {
+    const x = by[k], rep = x.find((r) => REP[k] && r.text.startsWith(REP[k])) || [...x].sort((p, q) => (p.score || 9) - (q.score || 9) || q.text.length - p.text.length)[0];
+    return `<button class="hcard ${S.topic === k ? "on" : ""}" data-t="${esc(k)}" aria-pressed="${S.topic === k}"><div class="tt"><span class="rk">${i + 1}</span>${esc(k)}</div><div class="mt">${x.length}건 · 평균 ${avg(x)}점</div><div class="qt">“${esc(rep.text.replace(/\s+/g, " "))}”</div></button>`;
+  }).join("");
+  const blank = all.filter((r) => r.topic === BLANK);
+  $("topics").innerHTML = ks.map((k) => `<button class="tp ${S.topic === k ? "on" : ""}" data-t="${esc(k)}" aria-pressed="${S.topic === k}"><span class="n">${esc(k)}</span><span class="stack" style="width:${by[k].length / max * 100}%">${LV.map(([s, l]) => { const n = by[k].filter((r) => r.score === s).length; return n ? `<span style="flex:${n};background:var(--s${s})" title="${l} ${n}건"></span>` : ""; }).join("")}</span><span class="v">${by[k].length}건</span><span class="a">${avg(by[k])}점</span></button>`).join("")
+    + (blank.length ? `<button class="tp none ${S.topic === BLANK ? "on" : ""}" data-t="${BLANK}" aria-pressed="${S.topic === BLANK}"><span class="n">${BLANK}</span><span class="stack"></span><span class="v">${blank.length}건</span><span class="a"></span></button>` : "");
+  document.querySelectorAll("#hot button,#topics button").forEach((b) => b.onclick = () => go({ topic: S.topic === b.dataset.t ? "" : b.dataset.t }));
+}
+
+// 그래프에서 고르면 그 조건으로 목록을 거르고 목록으로 이동
+function go(o) {
+  Object.assign(S, o, { shown: 20 }); render();
+  if (S.topic || S.score) $("filt").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+}
+
+function list() {
+  const q = S.q.trim().toLowerCase();
+  const a = scope().filter((r) => (S.topic ? r.topic === S.topic : r.topic !== BLANK) && (!S.score || r.score === S.score) && (!q || r.text.toLowerCase().includes(q)));
+  a.sort((x, y) => (S.sort === "low" ? (x.score || 9) - (y.score || 9) : 0) || y.date.localeCompare(x.date));
+  const c = [S.topic && `주제 <b>${esc(S.topic)}</b>`, S.score && `만족도 <b>${NAME[S.score]}</b>`].filter(Boolean);
+  $("filt").innerHTML = `<span>${c.length ? c.join(" · ") + " · " : ""}의견 <b>${a.length}</b>건</span>` + (c.length ? `<button class="clear" id="clr">필터 해제</button>` : "");
+  if (c.length) $("clr").onclick = () => go({ topic: "", score: 0 });
+  const hl = (s) => { s = esc(s); return q ? s.replace(new RegExp(esc(q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), (m) => `<mark>${m}</mark>`) : s; };
+  $("list").innerHTML = a.length ? a.slice(0, S.shown).map((r) => `<article class="rv"><div class="top"><span class="sdot" style="background:var(--${r.platform})" title="${PF[r.platform]}"></span><span class="badge">${r.score ? `<i style="background:var(--s${r.score})"></i>${NAME[r.score]} ${r.score}점` : "만족도 없음"}</span><span>${dot(day(r))}</span><span class="stag">${esc(r.topic)}</span></div><div class="c">${hl(r.text)}</div></article>`).join("") : `<div class="empty">조건에 맞는 의견이 없어요</div>`;
+  $("more").hidden = a.length <= S.shown;
+}
+
+const seg = (id, fn) => $(id).querySelectorAll("button").forEach((b) => b.onclick = () => {
+  $(id).querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b)); fn(b.dataset.v);
+});
+seg("f-store", (v) => { S.store = v; S.shown = 20; render(); });
+seg("f-sort", (v) => { S.sort = v; S.shown = 20; list(); });
+$("f-q").oninput = (e) => { S.q = e.target.value; S.shown = 20; list(); };
+$("more").onclick = () => { S.shown += 20; list(); };
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => S.all.length && trend(scope()), 150); });
+</script>
+<button class="totop" id="totop" type="button" aria-label="맨 위로" title="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+(() => {
+  const b = document.getElementById("totop");
+  const on = () => b.classList.toggle("show", scrollY > 600);
+  addEventListener("scroll", on, { passive: true }); on();
+  b.onclick = () => scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+})();
+</script>
+</body>
+</html>
