@@ -140,8 +140,8 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 @media (max-width:860px){.nav .nl{display:none}.nav .ns{display:inline}.nav a{white-space:nowrap}}
 
 /* 만족도 5단계. 전체 리뷰 탭 막대 색(라이트 #1a9b5e, 다크 #3cc382)을 '만족'에 두고, 만족할수록 라이트는 진하게·다크는 밝게 */
-:root{--s1:#bfe3ce;--s2:#8ccfab;--s3:#52b480;--s4:#1a9b5e;--s5:#0a5c36;--day:#1a9b5e;--mute:#cdd2da}
-@media (prefers-color-scheme: dark){:root{--s1:#25523c;--s2:#297552;--s3:#309a68;--s4:#3cc382;--s5:#a8efca;--day:#3cc382;--mute:#4a505b}}
+:root{--s1:#bfe3ce;--s2:#8ccfab;--s3:#52b480;--s4:#1a9b5e;--s5:#0a5c36;--day:#1a9b5e;--g-lo:#d9443b;--g-mid:#d5d9e0;--g-hi:#1a9b5e;--g-ink:#fff;--mute:#cdd2da}
+@media (prefers-color-scheme: dark){:root{--s1:#25523c;--s2:#297552;--s3:#309a68;--s4:#3cc382;--s5:#a8efca;--day:#3cc382;--g-lo:#ff7a70;--g-mid:#4a505b;--g-hi:#3cc382;--g-ink:#111317;--mute:#4a505b}}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
 .grid2 .panel{margin:0}
 .sat{display:grid;grid-template-columns:84px minmax(0,1fr) 92px;gap:12px;align-items:center;width:100%;padding:9px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
@@ -154,8 +154,9 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 .tp:hover,.tp.on{background:var(--quote)}
 .tp.none{color:var(--faint);margin-top:6px}
 .tp .n{font-size:16px}
-.stack{display:flex;gap:2px;height:14px}
-.stack span{height:100%;border-radius:3px;min-width:3px}
+.stack{display:flex;gap:2px;height:24px}
+.stack span{height:100%;border-radius:4px;min-width:16px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--g-ink);font-variant-numeric:tabular-nums}
+.stack .g-mid{color:var(--text)}
 .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--sub);margin-bottom:10px}
 .lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
 .badge{border-radius:5px;padding:1px 8px;font-size:13px;font-weight:600;color:var(--text);background:var(--chip);display:inline-flex;align-items:center;gap:6px}
@@ -168,7 +169,7 @@ button:focus-visible{outline:2px solid var(--android);outline-offset:2px}
   .hot{grid-template-columns:1fr}
   .sat{grid-template-columns:76px minmax(0,1fr) 84px}
   .tp{grid-template-columns:minmax(0,1fr) auto 48px;gap:6px 10px}
-  .tp .stack{grid-column:1/-1;grid-row:2;height:10px}
+  .tp .stack{grid-column:1/-1;grid-row:2;height:22px}
   .rv{padding:18px}
 }
 @media (max-width:480px){.nav{gap:2px;padding:8px 12px}.nav a{flex:1 1 auto;padding:8px 4px}}
@@ -218,7 +219,7 @@ button:focus-visible{outline:2px solid var(--android);outline-offset:2px}
   </section>
 
   <section class="card panel">
-    <div class="panel-head"><h2>주제별 만족도</h2></div>
+    <div class="panel-head inline"><h2>주제별 만족도</h2><span class="hint">막대 안 숫자는 의견 수</span></div>
     <div class="lg" id="lg"></div>
     <div id="topics"></div>
   </section>
@@ -240,6 +241,8 @@ button:focus-visible{outline:2px solid var(--android);outline-offset:2px}
 <script>
 const LV = [[5,"매우만족"],[4,"만족"],[3,"보통"],[2,"불만족"],[1,"매우불만족"]];
 const NAME = Object.fromEntries(LV), PF = { android: "Android", ios: "iOS" };
+// 주제별 만족도는 세 덩어리로 묶어서 비교 (불만족을 왼쪽 기준선에 맞춤)
+const GR = [["lo", "불만족 (1~2점)", [1, 2]], ["mid", "보통 (3점)", [3]], ["hi", "만족 (4~5점)", [4, 5]]];
 const BLANK = "내용 없음·테스트", SIDE = ["기타", "칭찬"];
 const REP = { "잔고·손익 조회": "각 계좌당", "찾기·사용 어려움": "뭐 어디", "차트·종목 정보": "국내 주식 차트", "오류·속도·접속": "시스템 오류" };
 const S = { all: [], store: "", topic: "", score: 0, q: "", sort: "new", shown: 20 };
@@ -256,7 +259,7 @@ fetch("data/feedback.json?" + Date.now()).then((r) => { if (!r.ok) throw new Err
   S.all = d.items;
   const ds = d.items.map(day).sort();
   $("updated").innerHTML = `<span>의견 ${dot(ds[0])}부터 ${dot(ds.at(-1))}까지</span><span class="sep">·</span><span>${esc(d.meta.source)}에서 ${dot(d.meta.fetched)}에 가져옴</span>`;
-  $("lg").innerHTML = LV.map(([n, l]) => `<span><i style="background:var(--s${n})"></i>${l}</span>`).join("");
+  $("lg").innerHTML = GR.map(([g, l]) => `<span><i style="background:var(--g-${g})"></i>${l}</span>`).join("");
   render();
 }).catch((e) => { console.error(e); $("updated").textContent = "데이터를 불러오지 못했어요"; });
 
@@ -305,13 +308,12 @@ function trend(all) {
 function topics(all, a) {
   const by = {}; a.forEach((r) => (by[r.topic] ||= []).push(r));
   const ks = Object.keys(by).sort((p, q) => SIDE.includes(p) - SIDE.includes(q) || by[q].length - by[p].length);
-  const max = Math.max(1, ...ks.map((k) => by[k].length));
   $("hot").innerHTML = ks.filter((k) => !SIDE.includes(k)).slice(0, 3).map((k, i) => {
     const x = by[k], rep = x.find((r) => REP[k] && r.text.startsWith(REP[k])) || [...x].sort((p, q) => (p.score || 9) - (q.score || 9) || q.text.length - p.text.length)[0];
     return `<button class="hcard ${S.topic === k ? "on" : ""}" data-t="${esc(k)}" aria-pressed="${S.topic === k}"><div class="tt"><span class="rk">${i + 1}</span>${esc(k)}</div><div class="mt">${x.length}건 · 평균 ${avg(x)}점</div><div class="qt">“${esc(rep.text.replace(/\s+/g, " "))}”</div></button>`;
   }).join("");
   const blank = all.filter((r) => r.topic === BLANK);
-  $("topics").innerHTML = ks.map((k) => `<button class="tp ${S.topic === k ? "on" : ""}" data-t="${esc(k)}" aria-pressed="${S.topic === k}"><span class="n">${esc(k)}</span><span class="stack" style="width:${by[k].length / max * 100}%">${LV.map(([s, l]) => { const n = by[k].filter((r) => r.score === s).length; return n ? `<span style="flex:${n};background:var(--s${s})" title="${l} ${n}건"></span>` : ""; }).join("")}</span><span class="v">${by[k].length}건</span><span class="a">${avg(by[k])}점</span></button>`).join("")
+  $("topics").innerHTML = ks.map((k) => `<button class="tp ${S.topic === k ? "on" : ""}" data-t="${esc(k)}" aria-pressed="${S.topic === k}"><span class="n">${esc(k)}</span><span class="stack">${GR.map(([g, l, v]) => { const n = by[k].filter((r) => v.includes(r.score)).length; return n ? `<span class="g-${g}" style="flex:${n};background:var(--g-${g})" title="${l} ${n}건">${n}</span>` : ""; }).join("")}</span><span class="v">${by[k].length}건</span><span class="a">${avg(by[k])}점</span></button>`).join("")
     + (blank.length ? `<button class="tp none ${S.topic === BLANK ? "on" : ""}" data-t="${BLANK}" aria-pressed="${S.topic === BLANK}"><span class="n">${BLANK}</span><span class="stack"></span><span class="v">${blank.length}건</span><span class="a"></span></button>` : "");
   document.querySelectorAll("#hot button,#topics button").forEach((b) => b.onclick = () => go({ topic: S.topic === b.dataset.t ? "" : b.dataset.t }));
 }
