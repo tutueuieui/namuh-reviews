@@ -1,14 +1,14 @@
 {
 "meta": {
-"updated": "2026-12-25T06:06:45.760598+00:00",
+"updated": "2026-12-25T13:53:03.577936+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
 "new": 0
 },
 "ios": {
-"fetched": 0,
-"new": 0
+"fetched": 500,
+"new": 53
 }
 },
 "android_id": "com.wooriwm.txsmart",
@@ -16,17 +16,28 @@
 "store_stats": {
 "android": {
 "score": 2.4610927,
-"ratings": 12580,
+"ratings": 12579,
 "version": "9.99"
 },
 "ios": {
-"score": 2.49423,
+"score": 2.49548,
 "ratings": 3205,
 "version": "12.77"
 }
 }
 },
 "reviews": [
+{
+"id": "i_14950777003",
+"store": "ios",
+"rating": 5,
+"title": "잔고손액은 왜 두줄로 된거예요??",
+"content": "일자로 좀 바꿔주세요",
+"version": "12.77",
+"date": "2026-12-23T14:47:46-07:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_8d6fb08c-9bac-4d33-85e9-b6c6f241a161",
 "store": "android",
