@@ -1,14 +1,14 @@
 {
 "meta": {
-"updated": "2026-12-26T00:03:18.951601+00:00",
+"updated": "2026-12-26T05:57:25.167608+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
 "new": 0
 },
 "ios": {
-"fetched": 500,
-"new": 52
+"fetched": 0,
+"new": 0
 }
 },
 "android_id": "com.wooriwm.txsmart",
