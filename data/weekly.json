@@ -1,5 +1,137 @@
 [
  {
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "generated": "2026-12-28T01:14:28.738762+09:00",
+  "store_stats": {
+   "android": {
+    "score": 2.465503,
+    "ratings": 12580,
+    "version": "9.99"
+   },
+   "ios": {
+    "score": 2.49548,
+    "ratings": 3205,
+    "version": "12.77"
+   }
+  },
+  "stores": {
+   "android": {
+    "count": 9,
+    "prev_count": 16,
+    "avg": 2.11,
+    "prev_avg": 2.12,
+    "neg_ratio": 67,
+    "store_score": 2.465503,
+    "prev_store_score": 2.4592347,
+    "version": "9.99",
+    "top_categories": [
+     {
+      "name": "오류·버그",
+      "count": 2,
+      "prev": 12,
+      "avg": 1.0
+     },
+     {
+      "name": "기타",
+      "count": 2,
+      "prev": 1,
+      "avg": 4.5
+     },
+     {
+      "name": "디자인·UI",
+      "count": 1,
+      "prev": 0,
+      "avg": 2.0
+     },
+     {
+      "name": "로그인·인증",
+      "count": 1,
+      "prev": 6,
+      "avg": 3.0
+     },
+     {
+      "name": "주문·체결",
+      "count": 1,
+      "prev": 2,
+      "avg": 1.0
+     }
+    ],
+    "rising": [],
+    "praise": 0,
+    "complaints": [
+     {
+      "rating": 1,
+      "content": "개발자 느개미가 살자해서 만든듯 고개센터 전화 안받고 렉 겁나게 걸리고 쓰레기임",
+      "date": "2026-12-21T00:26:55+00:00",
+      "likes": 1,
+      "cats": [
+       "속도·렉",
+       "고객센터"
+      ]
+     },
+     {
+      "rating": 1,
+      "content": "이제 테두리 다없애가지고 터치도 힘들게 만들어놨네",
+      "date": "2026-12-21T02:25:06+00:00",
+      "likes": 1,
+      "cats": [
+       "기능 삭제·변경"
+      ]
+     },
+     {
+      "rating": 2,
+      "content": "퀵메뉴 갯수가6개로 늘어나니 버튼크기가 작어서 불편합니다. 어짜피 4개정도면 충분한데 언제부터인가 늘어나서 개~불편.. 4~5개로 줄이던지 갯수를 선택하게 만들던지",
+      "date": "2026-12-23T08:33:12+00:00",
+      "likes": 0,
+      "cats": [
+       "디자인·UI"
+      ]
+     }
+    ],
+    "compliments": []
+   },
+   "ios": {
+    "count": 3,
+    "prev_count": 5,
+    "avg": 3.0,
+    "prev_avg": 2.0,
+    "neg_ratio": 33,
+    "store_score": 2.49548,
+    "prev_store_score": 2.49609,
+    "version": "12.77",
+    "top_categories": [
+     {
+      "name": "기타",
+      "count": 1,
+      "prev": 0,
+      "avg": 5.0
+     },
+     {
+      "name": "디자인·UI",
+      "count": 1,
+      "prev": 0,
+      "avg": 3.0
+     },
+     {
+      "name": "주문·체결",
+      "count": 1,
+      "prev": 1,
+      "avg": 1.0
+     }
+    ],
+    "rising": [],
+    "praise": 0,
+    "complaints": [],
+    "compliments": []
+   }
+  },
+  "headline": [
+   "Android 리뷰 9건(전주 대비 -7), 평균 ★2.1(전주 ★2.1). 가장 많이 언급된 주제는 '오류·버그' 2건.",
+   "iOS 리뷰 3건(전주 대비 -2), 평균 ★3.0(전주 ★2.0). 가장 많이 언급된 주제는 '디자인·UI' 1건."
+  ]
+ },
+ {
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
   "generated": "2026-12-21T03:26:33.873933+09:00",
