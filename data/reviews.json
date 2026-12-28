@@ -1,14 +1,14 @@
 {
 "meta": {
-"updated": "2026-12-28T01:10:46.469363+00:00",
+"updated": "2026-12-28T08:11:44.862611+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
 "new": 0
 },
 "ios": {
-"fetched": 500,
-"new": 52
+"fetched": 0,
+"new": 0
 }
 },
 "android_id": "com.wooriwm.txsmart",
@@ -541,7 +541,7 @@
 "content": "자잘한 오류가 많음 추후 보안 위협에 대비할 만한 사이버 보안 역량이 충분한지 의구심이 듬",
 "version": "9.98",
 "date": "2026-12-10T06:55:51+00:00",
-"likes": 0,
+"likes": 1,
 "replied": false
 },
 {
@@ -1070,7 +1070,7 @@
 "version": "9.96",
 "date": "2026-11-18T05:04:37+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_9cbdef03-b79b-4da2-866a-8686847f5b7d",
@@ -1180,7 +1180,7 @@
 "version": "",
 "date": "2026-11-11T09:57:04+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_eda7916f-0d5d-4918-b2b8-c4350f98f2f1",
@@ -1191,7 +1191,7 @@
 "version": "9.96",
 "date": "2026-11-11T00:17:54+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14776154157",
@@ -3148,7 +3148,7 @@
 "content": "다크모드...제발!!!좀 일관성있게 넣어라 어떤건 적용됐다가 다음화면은 적용안됐다가 밤에 보면 반짝반짝 눈아픔",
 "version": "9.89",
 "date": "2026-08-06T20:26:08+00:00",
-"likes": 0,
+"likes": 1,
 "replied": true
 },
 {
