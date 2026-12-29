@@ -1,22 +1,22 @@
 {
 "meta": {
-"updated": "2026-12-29T02:26:44.303852+00:00",
+"updated": "2026-12-29T11:04:16.534065+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 1
 },
 "ios": {
-"fetched": 500,
-"new": 52
+"fetched": 0,
+"new": 0
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4700997,
-"ratings": 12580,
+"score": 2.4688797,
+"ratings": 12581,
 "version": "9.99"
 },
 "ios": {
@@ -27,6 +27,17 @@
 }
 },
 "reviews": [
+{
+"id": "a_98012ac1-fcc7-4ec3-bc84-e9d2b8dd5774",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "그만좀 튕겼으면 좋겠고 디자인 변경되면서 빠르게 매매 할수 있던 유일한 장점도 사라짐",
+"version": "9.99",
+"date": "2026-12-28T08:22:10+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "i_14950777003",
 "store": "ios",
@@ -47,7 +58,7 @@
 "version": "9.99",
 "date": "2026-12-23T08:33:12+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_4aff3b68-3124-49ce-9c08-5be4182baa68",
@@ -58,7 +69,7 @@
 "version": "",
 "date": "2026-12-23T08:31:16+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14947247726",
@@ -80,7 +91,7 @@
 "version": "9.99",
 "date": "2026-12-22T03:33:47+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_70bc6de6-de8d-4422-9268-d6b991ec18bb",
@@ -91,7 +102,7 @@
 "version": "9.98",
 "date": "2026-12-21T12:08:02+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_eb2cb1c9-37d0-491b-bf0f-792cda1f6bc0",
@@ -102,7 +113,7 @@
 "version": "9.98",
 "date": "2026-12-21T08:52:41+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_5d5d1769-024a-4c9e-b4d8-4fabb5a15479",
@@ -124,7 +135,7 @@
 "version": "9.98",
 "date": "2026-12-21T00:26:55+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14939915515",
@@ -146,7 +157,7 @@
 "version": "9.98",
 "date": "2026-12-20T23:17:37+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_77334968-6e98-4ee0-a741-c1060b79e85e",
@@ -157,7 +168,7 @@
 "version": "8.89",
 "date": "2026-12-20T20:20:49+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14937088942",
@@ -190,7 +201,7 @@
 "version": "9.98",
 "date": "2026-12-18T10:05:27+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_19de7541-86bb-4e82-839b-94777d45cfdf",
@@ -201,7 +212,7 @@
 "version": "9.98",
 "date": "2026-12-18T10:02:06+00:00",
 "likes": 3,
-"replied": false
+"replied": true
 },
 {
 "id": "a_16f6de72-d4a8-41aa-a482-471228faa140",
@@ -212,7 +223,7 @@
 "version": "9.98",
 "date": "2026-12-18T10:01:35+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_804fc5c0-42b9-4dba-b77f-1630c7e4de46",
@@ -223,7 +234,7 @@
 "version": "9.98",
 "date": "2026-12-18T10:01:33+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_9a19e882-dcaa-4d5f-a4da-f747b6523629",
@@ -234,7 +245,7 @@
 "version": "9.98",
 "date": "2026-12-18T09:59:26+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_cfc9cdeb-e861-42ff-b924-e9bc62c70201",
@@ -256,7 +267,7 @@
 "version": "9.98",
 "date": "2026-12-18T09:43:57+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_62ef214f-37c8-4e05-a09a-5f8c2abf7f21",
@@ -267,7 +278,7 @@
 "version": "9.99",
 "date": "2026-12-18T03:55:46+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14927677368",
@@ -311,7 +322,7 @@
 "version": "9.98",
 "date": "2026-12-17T01:28:44+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_5ee4a378-acea-49c4-a6b1-72515739cb13",
@@ -322,7 +333,7 @@
 "version": "9.98",
 "date": "2026-12-17T00:48:42+00:00",
 "likes": 3,
-"replied": false
+"replied": true
 },
 {
 "id": "a_b891e8e5-7d16-439f-97d6-72cf65a39f78",
@@ -333,7 +344,7 @@
 "version": "9.98",
 "date": "2026-12-16T10:48:07+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_1f06ca62-6cd8-476c-b103-d016aa85fd20",
@@ -366,7 +377,7 @@
 "version": "9.98",
 "date": "2026-12-14T09:28:44+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_803302f6-5724-42a8-bd4f-182cef0d317b",
@@ -377,7 +388,7 @@
 "version": "9.98",
 "date": "2026-12-14T09:21:40+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_2fa06abd-044b-4550-896e-9e2a66e0f654",
@@ -388,7 +399,7 @@
 "version": "9.98",
 "date": "2026-12-14T04:43:33+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_f4fe3332-6b33-423a-a266-b5e09fc8859f",
@@ -399,7 +410,7 @@
 "version": "9.98",
 "date": "2026-12-13T06:39:26+00:00",
 "likes": 2,
-"replied": false
+"replied": true
 },
 {
 "id": "a_b8a50164-9550-4d41-b2d6-448482cd894c",
@@ -410,7 +421,7 @@
 "version": "9.98",
 "date": "2026-12-12T15:49:06+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_45eafca5-04d9-46f7-b6a3-42db1ed7c065",
@@ -421,7 +432,7 @@
 "version": "",
 "date": "2026-12-12T12:22:50+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_89557210-3e33-4917-a58f-782b03718fe1",
@@ -432,7 +443,7 @@
 "version": "",
 "date": "2026-12-12T00:47:56+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_fdb852f1-700b-4789-a917-98781360b237",
@@ -443,7 +454,7 @@
 "version": "9.98",
 "date": "2026-12-11T15:06:24+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_a2eaf3a1-377e-4e4e-ad7c-c91889e3a9b4",
@@ -454,7 +465,7 @@
 "version": "9.98",
 "date": "2026-12-11T08:29:33+00:00",
 "likes": 4,
-"replied": false
+"replied": true
 },
 {
 "id": "a_3122ce15-129e-408d-adca-3e44aabaa3aa",
@@ -465,7 +476,7 @@
 "version": "9.98",
 "date": "2026-12-11T06:24:18+00:00",
 "likes": 2,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14899668378",
@@ -487,7 +498,7 @@
 "version": "9.98",
 "date": "2026-12-11T04:02:38+00:00",
 "likes": 5,
-"replied": false
+"replied": true
 },
 {
 "id": "a_5dadb45d-d4cd-45ff-b4f6-2eaca2507e5c",
@@ -498,7 +509,7 @@
 "version": "9.98",
 "date": "2026-12-11T02:05:30+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_0abe9be8-eae4-4abb-aa5c-bfceb009a200",
@@ -509,7 +520,7 @@
 "version": "9.98",
 "date": "2026-12-11T00:05:25+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14897881637",
@@ -542,7 +553,7 @@
 "version": "9.98",
 "date": "2026-12-10T06:55:51+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14895398170",
@@ -586,7 +597,7 @@
 "version": "9.98",
 "date": "2026-12-09T00:26:55+00:00",
 "likes": 2,
-"replied": false
+"replied": true
 },
 {
 "id": "a_00440452-8865-4923-8424-0184cf0aaaab",
@@ -597,7 +608,7 @@
 "version": "9.98",
 "date": "2026-12-08T23:31:41+00:00",
 "likes": 3,
-"replied": false
+"replied": true
 },
 {
 "id": "a_1b4e5fd8-c70c-4a5e-8186-50f93cfc9ee7",
@@ -608,7 +619,7 @@
 "version": "9.98",
 "date": "2026-12-08T05:20:07+00:00",
 "likes": 5,
-"replied": false
+"replied": true
 },
 {
 "id": "a_ee0faa13-07ea-4cd3-9033-69268cfc5a8b",
@@ -619,7 +630,7 @@
 "version": "9.98",
 "date": "2026-12-08T04:10:38+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_05b0a829-eb3a-41df-a612-71079556bf81",
@@ -630,7 +641,7 @@
 "version": "9.98",
 "date": "2026-12-07T23:13:00+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14885668010",
@@ -652,7 +663,7 @@
 "version": "9.98",
 "date": "2026-12-07T10:06:13+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_f3cc193a-f73a-403a-8ae8-76f35ea7c26d",
@@ -696,7 +707,7 @@
 "version": "9.98",
 "date": "2026-12-06T09:03:51+00:00",
 "likes": 4,
-"replied": false
+"replied": true
 },
 {
 "id": "a_95263a25-af1c-4808-a2a2-93a136642503",
@@ -707,7 +718,7 @@
 "version": "9.96",
 "date": "2026-12-05T20:08:10+00:00",
 "likes": 5,
-"replied": false
+"replied": true
 },
 {
 "id": "a_b0430020-f2df-4894-8439-6c8859a6f3ce",
@@ -718,7 +729,7 @@
 "version": "9.98",
 "date": "2026-12-05T01:12:33+00:00",
 "likes": 3,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14873818802",
@@ -740,7 +751,7 @@
 "version": "9.96",
 "date": "2026-12-04T06:09:34+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_25dbf1cf-0145-4dbb-974c-8378b784a36a",
@@ -751,7 +762,7 @@
 "version": "9.98",
 "date": "2026-12-04T04:26:18+00:00",
 "likes": 3,
-"replied": false
+"replied": true
 },
 {
 "id": "a_d049af62-7992-4e82-9e40-6be8c0503719",
@@ -762,7 +773,7 @@
 "version": "9.98",
 "date": "2026-12-04T01:18:12+00:00",
 "likes": 4,
-"replied": false
+"replied": true
 },
 {
 "id": "a_d4517960-932b-42ef-93ae-dc57bd7f7565",
@@ -773,7 +784,7 @@
 "version": "9.98",
 "date": "2026-12-04T00:29:00+00:00",
 "likes": 2,
-"replied": false
+"replied": true
 },
 {
 "id": "a_e161f97e-2f8d-464b-9567-735675b2cdc6",
@@ -784,7 +795,7 @@
 "version": "",
 "date": "2026-12-04T00:21:40+00:00",
 "likes": 2,
-"replied": false
+"replied": true
 },
 {
 "id": "a_997c8b7f-2aba-4b10-b2f7-cb8f06edfc9e",
@@ -795,7 +806,7 @@
 "version": "9.98",
 "date": "2026-12-03T11:56:15+00:00",
 "likes": 3,
-"replied": false
+"replied": true
 },
 {
 "id": "a_7d24c8f0-501f-444e-a585-c1dd52a08abf",
@@ -806,7 +817,7 @@
 "version": "9.98",
 "date": "2026-12-02T13:02:38+00:00",
 "likes": 3,
-"replied": false
+"replied": true
 },
 {
 "id": "a_be7889cf-1298-4440-a186-d2bb4fec7cab",
@@ -817,7 +828,7 @@
 "version": "9.98",
 "date": "2026-12-02T12:29:12+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14862013698",
@@ -839,7 +850,7 @@
 "version": "9.96",
 "date": "2026-12-01T00:25:01+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_612b6f96-57cb-4bfe-8aa6-1d6d4b97037f",
@@ -850,7 +861,7 @@
 "version": "9.96",
 "date": "2026-11-30T04:30:28+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_edf3da41-6b26-4fde-a4e8-f4aab36fa66c",
@@ -861,7 +872,7 @@
 "version": "9.96",
 "date": "2026-11-30T02:42:58+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14851661684",
@@ -894,7 +905,7 @@
 "version": "",
 "date": "2026-11-26T03:56:38+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14831035333",
@@ -916,7 +927,7 @@
 "version": "",
 "date": "2026-11-24T09:43:12+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_3010eb0f-2fb7-4cf8-a46b-355496763873",
@@ -927,7 +938,7 @@
 "version": "9.96",
 "date": "2026-11-24T07:23:26+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_74633d07-f8ab-427d-875c-5ac6970c7b71",
@@ -938,7 +949,7 @@
 "version": "9.96",
 "date": "2026-11-24T02:09:58+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_4765a17e-7f78-4aae-b5ce-8e2ccf116fdf",
@@ -949,7 +960,7 @@
 "version": "9.96",
 "date": "2026-11-24T01:58:07+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_92ff6c5f-593a-46e5-bd5b-77ea6ffa0c1f",
@@ -971,7 +982,7 @@
 "version": "9.96",
 "date": "2026-11-23T23:33:29+00:00",
 "likes": 2,
-"replied": false
+"replied": true
 },
 {
 "id": "a_1de9feef-6df6-40f0-8ffd-0be2a19afad1",
@@ -982,7 +993,7 @@
 "version": "9.96",
 "date": "2026-11-23T06:20:18+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14824674269",
