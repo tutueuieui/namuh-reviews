@@ -1,6 +1,6 @@
 {
 "meta": {
-"updated": "2026-12-28T19:06:04.939063+00:00",
+"updated": "2026-12-29T02:26:44.303852+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
@@ -15,8 +15,8 @@
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4688797,
-"ratings": 12582,
+"score": 2.4700997,
+"ratings": 12580,
 "version": "9.99"
 },
 "ios": {
@@ -1037,7 +1037,7 @@
 "version": "9.96",
 "date": "2026-11-19T02:01:03+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "a_f1d7c578-f8d9-41f4-84c8-fe07bfcc2718",
@@ -1059,7 +1059,7 @@
 "version": "9.96",
 "date": "2026-11-18T13:53:53+00:00",
 "likes": 9,
-"replied": false
+"replied": true
 },
 {
 "id": "a_1eba8eca-f4a5-48a6-b677-305fc3448e64",
@@ -1081,7 +1081,7 @@
 "version": "9.96",
 "date": "2026-11-18T03:29:03+00:00",
 "likes": 0,
-"replied": false
+"replied": true
 },
 {
 "id": "a_b672d9a8-1636-4900-a702-648ca008e1a2",
@@ -1092,7 +1092,7 @@
 "version": "9.96",
 "date": "2026-11-17T00:51:34+00:00",
 "likes": 1,
-"replied": false
+"replied": true
 },
 {
 "id": "i_14797601356",
