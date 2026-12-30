@@ -1,32 +1,43 @@
 {
 "meta": {
-"updated": "2026-12-30T00:41:57.765332+00:00",
+"updated": "2026-12-30T07:56:35.133400+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 2
+"new": 1
 },
 "ios": {
-"fetched": 500,
-"new": 52
+"fetched": 0,
+"new": 0
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4704905,
-"ratings": 12583,
+"score": 2.469269,
+"ratings": 12584,
 "version": "9.99"
 },
 "ios": {
-"score": 2.49548,
-"ratings": 3205,
+"score": 2.49626,
+"ratings": 3206,
 "version": "12.77"
 }
 }
 },
 "reviews": [
+{
+"id": "a_8a3b876d-0530-4f4e-bfcb-fce399fb41c2",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "생체인증 로그인 조온나 느립니다.",
+"version": "9.99",
+"date": "2026-12-29T05:01:59+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_2aa04a8b-1962-44ac-b166-00244c131a00",
 "store": "android",
