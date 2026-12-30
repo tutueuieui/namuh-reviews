@@ -1,10 +1,10 @@
 {
 "meta": {
-"updated": "2026-12-29T18:52:09.203618+00:00",
+"updated": "2026-12-30T00:41:57.765332+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 2
 },
 "ios": {
 "fetched": 500,
@@ -15,8 +15,8 @@
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4688797,
-"ratings": 12581,
+"score": 2.4704905,
+"ratings": 12583,
 "version": "9.99"
 },
 "ios": {
@@ -27,6 +27,28 @@
 }
 },
 "reviews": [
+{
+"id": "a_2aa04a8b-1962-44ac-b166-00244c131a00",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "폴더블 폼팩터 좀",
+"version": "9.99",
+"date": "2026-12-29T00:16:43+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "a_27efd2c9-dab0-4f9d-8f14-e7bb2dffe915",
+"store": "android",
+"rating": 4,
+"title": "",
+"content": "갑자기 차트가 왜 26년9월이전은 안나오는걸까요?",
+"version": "9.99",
+"date": "2026-12-28T23:34:50+00:00",
+"likes": 7,
+"replied": false
+},
 {
 "id": "a_98012ac1-fcc7-4ec3-bc84-e9d2b8dd5774",
 "store": "android",
@@ -68,7 +90,7 @@
 "content": "인증 없이 매매 거래 방식은 매우 위험해 보입니다. 기존대로 비밀번호 한 번 입력하고 원할 경우 저장해서 쓰는 것으로 다시 바꿔주시기 바랍니다.",
 "version": "",
 "date": "2026-12-23T08:31:16+00:00",
-"likes": 0,
+"likes": 1,
 "replied": true
 },
 {
@@ -552,7 +574,7 @@
 "content": "자잘한 오류가 많음 추후 보안 위협에 대비할 만한 사이버 보안 역량이 충분한지 의구심이 듬",
 "version": "9.98",
 "date": "2026-12-10T06:55:51+00:00",
-"likes": 1,
+"likes": 2,
 "replied": true
 },
 {
