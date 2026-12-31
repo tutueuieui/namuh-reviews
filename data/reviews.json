@@ -1,22 +1,22 @@
 {
 "meta": {
-"updated": "2026-12-31T02:45:30.763294+00:00",
+"updated": "2026-12-31T11:01:14.701582+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 1
 },
 "ios": {
-"fetched": 500,
-"new": 52
+"fetched": 100,
+"new": 0
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4713693,
-"ratings": 12584,
+"score": 2.4704905,
+"ratings": 12585,
 "version": "9.99"
 },
 "ios": {
@@ -27,6 +27,17 @@
 }
 },
 "reviews": [
+{
+"id": "a_0b1adcc5-76fc-4c2a-b7ab-054d106ffd34",
+"store": "android",
+"rating": 1,
+"title": "",
+"content": "로그인 안댐 또 뭔 일인지",
+"version": "",
+"date": "2026-12-30T03:14:15+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_8a3b876d-0530-4f4e-bfcb-fce399fb41c2",
 "store": "android",
