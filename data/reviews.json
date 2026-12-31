@@ -1,22 +1,22 @@
 {
 "meta": {
-"updated": "2026-12-31T11:01:14.701582+00:00",
+"updated": "2026-12-31T18:49:08.022984+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
 "new": 1
 },
 "ios": {
-"fetched": 100,
-"new": 0
+"fetched": 500,
+"new": 52
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4704905,
-"ratings": 12585,
+"score": 2.4725914,
+"ratings": 12586,
 "version": "9.99"
 },
 "ios": {
@@ -27,6 +27,17 @@
 }
 },
 "reviews": [
+{
+"id": "a_190dbbb0-4932-44e1-97c3-9f2c874b530f",
+"store": "android",
+"rating": 5,
+"title": "",
+"content": "본인인증이안되요",
+"version": "9.99",
+"date": "2026-12-30T13:54:00+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_0b1adcc5-76fc-4c2a-b7ab-054d106ffd34",
 "store": "android",
