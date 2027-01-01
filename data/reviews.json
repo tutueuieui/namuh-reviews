@@ -1,6 +1,6 @@
 {
 "meta": {
-"updated": "2026-12-31T18:49:08.022984+00:00",
+"updated": "2027-01-01T00:42:04.754802+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
@@ -15,8 +15,8 @@
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4725914,
-"ratings": 12586,
+"score": 2.4746888,
+"ratings": 12587,
 "version": "9.99"
 },
 "ios": {
@@ -27,6 +27,17 @@
 }
 },
 "reviews": [
+{
+"id": "a_b5a021c4-2e62-47b8-ba9c-249218dbd100",
+"store": "android",
+"rating": 5,
+"title": "",
+"content": "일반 주식관련은 차트도 깔끔하고 괜찮음. 다만 선물옵션 관련해서는 아주 꽝이네요. 선물옵션 예약매수/매도기능 없음. 야간선물은 분봉차트 확인도 안되고...엉망징창이네요.",
+"version": "9.99",
+"date": "2026-12-30T23:40:14+00:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_190dbbb0-4932-44e1-97c3-9f2c874b530f",
 "store": "android",
