@@ -1,32 +1,54 @@
 {
 "meta": {
-"updated": "2027-01-01T23:42:38.642481+00:00",
+"updated": "2027-01-02T06:26:09.185562+00:00",
 "last_run": {
 "android": {
 "fetched": 500,
-"new": 0
+"new": 1
 },
 "ios": {
-"fetched": 500,
-"new": 52
+"fetched": 100,
+"new": 1
 }
 },
 "android_id": "com.wooriwm.txsmart",
 "ios_id": "486312400",
 "store_stats": {
 "android": {
-"score": 2.4746888,
-"ratings": 12585,
+"score": 2.4767828,
+"ratings": 12587,
 "version": "9.99"
 },
 "ios": {
-"score": 2.4961,
-"ratings": 3205,
+"score": 2.49562,
+"ratings": 3206,
 "version": "12.77"
 }
 }
 },
 "reviews": [
+{
+"id": "a_6fabc8f7-b4d0-4d4d-952b-6de628aa2bd7",
+"store": "android",
+"rating": 5,
+"title": "",
+"content": "편리해서 감사히 사용하고 있어요.",
+"version": "9.99",
+"date": "2027-01-01T02:29:46+00:00",
+"likes": 0,
+"replied": false
+},
+{
+"id": "i_14984334642",
+"store": "ios",
+"rating": 1,
+"title": "체결 카톡문자 해결좀 해요",
+"content": "아니 오전오후에 장이 끝났는데\n정규장때 매수 매도한게 4시 넘어서 카톡으로 매슈매도알림 오거나 오늘 1/1 휴일인데 \n계속 오네",
+"version": "12.77",
+"date": "2026-12-31T16:17:00-07:00",
+"likes": 0,
+"replied": false
+},
 {
 "id": "a_b5a021c4-2e62-47b8-ba9c-249218dbd100",
 "store": "android",
